@@ -28,18 +28,17 @@ permalink: /works
 
     <article class="work-card"
              data-year="2026"
-             data-instrumentation="Chamber">
+             data-instrumentation="Orchestra and large ensemble (10 or more musicians)">
 
       <button class="work-title" type="button">
-        String Quartet No. 2
+        Ping-Pong
       </button>
 
       <div class="work-details" hidden>
         <p><strong>Year:</strong> 2026</p>
-        <p><strong>Instrumentation:</strong> Chamber</p>
-        <p><strong>First performance:</strong> To be announced</p>
-        <p><strong>Recording:</strong> To be added</p>
-        <p>A description of the composition goes here.</p>
+        <p><strong>Instrumentation:</strong>Flute, oboe, clarinet, bassoon, French horn, trumpet, trombone, 2 percussionists, harp, 2 violins, viola, violoncello, and double bass</p>
+        <p><strong>First performance:</strong>To be premiered by the San Francisco Contemporary Music Players in January 2027 in San Francisco.</p>
+        <p>Commissioned by the ARTZenter Institute.</p>
       </div>
 
     </article>
