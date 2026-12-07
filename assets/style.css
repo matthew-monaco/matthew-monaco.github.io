@@ -338,7 +338,7 @@ details[open] > *:not(summary) {
    ========================================= */
 
 #works-page {
-  --works-green: #244b37;
+  --works-green: #228B22;
   --works-highlight: #dcebdd;
   --works-border: rgba(80, 80, 80, 0.28);
   --works-gap: 12px;
@@ -389,7 +389,7 @@ details[open] > *:not(summary) {
 #works-page .works-category {
   font-size: 0.95em;
   font-weight: 700;
-  color: #244b37;
+  color: #228B22;
   margin: 0 0 12px;
   padding: 0 0 10px;
   border-bottom: 1px solid var(--works-border);
