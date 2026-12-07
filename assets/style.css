@@ -364,7 +364,7 @@ details[open] > *:not(summary) {
   height: auto;
 
   border: 1px solid var(--works-border);
-   border-radius: 6px;
+   border-radius: 8px;
   padding: 8px 14px;
 
   display: flex;
@@ -533,6 +533,7 @@ details[open] > *:not(summary) {
   #works-page .works-mode {
     padding: 8px 10px;
     font-size: 0.8em;
+     border-radius: 8px;
   }
 
 }
