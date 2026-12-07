@@ -419,6 +419,7 @@ details[open] > *:not(summary) {
   height: auto;
 
   border: 1px solid var(--works-border);
+   border-radius: 6px;
   padding: 8px 14px;
 
   display: flex;
