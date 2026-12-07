@@ -411,7 +411,7 @@ details[open] > *:not(summary) {
   position: relative;
   box-sizing: border-box;
 
-  aspect-ratio: 2.5 / 1;
+  aspect-ratio: 3.5 / 1;
   min-width: 0;
 
   border: 1px solid var(--works-border);
