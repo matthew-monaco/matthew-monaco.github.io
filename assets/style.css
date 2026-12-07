@@ -426,7 +426,12 @@ details[open] > *:not(summary) {
   font-weight: 700;
   line-height: 1.5;
 
-  transition: color 0.2s ease;
+  transform-origin: left center;
+   transition: color 0.2s ease, transform 0.2s ease;
+}
+
+#works-page .work-card:hover .work-title {
+  transform: scale(1.1);
 }
 
 /* -----------------------------------------
