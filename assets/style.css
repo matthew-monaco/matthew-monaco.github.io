@@ -136,63 +136,6 @@ details > *:not(summary) {
 }
 
 /* =========================
-   WORKS DROPDOWN (CUSTOM)
-========================= */
-
-.works-dropdown {
-  position: relative;
-  display: inline-block;
-}
-
-/* the button replaces the link look */
-.works-toggle {
-  background: none;
-  border: none;
-  font: inherit;
-  cursor: pointer;
-}
-
-/* dropdown menu */
-.works-menu {
-  position: absolute;
-  top: calc(100% + 8px);
-  left: 50%;
-  transform: translateX(-50%);
-
-  display: none;
-  flex-direction: column;
-  gap: 6px;
-
-  background: #f2f2f2;
-  border: 1px solid rgba(0,0,0,0.15);
-  padding: 8px 10px;
-  border-radius: 8px;
-
-  z-index: 9999;
-
-  width: max-content;   /* key change */
-}
-
-/* show state */
-.works-dropdown.open .works-menu {
-  display: flex;
-}
-
-/* dropdown items */
-.works-item {
-  text-decoration: none;
-  color: black;
-  padding: 4px 6px;
-  border-radius: 5px;
-  white-space: nowrap;
-}
-
-.works-item:hover {
-  color: forestgreen;
-  background: rgba(0, 128, 0, 0.08);
-}
-
-/* =========================
    FOOTER
 ========================= */
 
