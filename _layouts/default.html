@@ -9,25 +9,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="Green_M.png">
 </head>
-
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-  const dropdown = document.querySelector(".works-dropdown");
-  const toggle = document.querySelector(".works-toggle");
-
-  toggle.addEventListener("click", (e) => {
-    e.preventDefault();
-    dropdown.classList.toggle("open");
-  });
-
-  // close on outside click
-  document.addEventListener("click", (e) => {
-    if (!dropdown.contains(e.target)) {
-      dropdown.classList.remove("open");
-    }
-  });
-});
-</script>
   
 <body>
 
@@ -48,18 +29,8 @@ document.addEventListener("DOMContentLoaded", () => {
       <a href="/about" class="nav-link {% if page.url contains 'about' %}active{% endif %}">About</a>
       <span class="nav-dot">▪</span>
 
-      <div class="works-dropdown">
-  <button class="nav-link works-toggle {% if page.url contains 'works' %}active{% endif %}" type="button">
-    Works
-  </button>
-
-  <div class="works-menu">
-    <a href="/works_chronological" class="works-item">Chronological</a>
-    <a href="/works_by_instrumentation" class="works-item">By instrumentation</a>
-  </div>
-</div>
-
-<span class="nav-dot">▪</span>
+      <a href="/works" class="nav-link {% if page.url contains 'works' %}active{% endif %}">Works</a>
+      <span class="nav-dot">▪</span>
 
       <a href="/listen" class="nav-link {% if page.url contains 'listen' %}active{% endif %}">Listen</a>
       <span class="nav-dot">▪</span>
