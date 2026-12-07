@@ -413,7 +413,7 @@ details[open] > *:not(summary) {
 
   width: 100%;
   min-width: 0;
-  min-height: 50px;
+  min-height: 35px;
   height: auto;
 
   border: 1px solid var(--works-border);
