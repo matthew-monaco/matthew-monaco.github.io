@@ -165,41 +165,25 @@ document.addEventListener("DOMContentLoaded", function () {
 
     button.setAttribute("aria-expanded", "false");
 
-    // Create close button
-
-    const closeButton = document.createElement("button");
-
-    closeButton.className = "work-close";
-    closeButton.type = "button";
-    closeButton.textContent = "×";
-    closeButton.setAttribute(
-      "aria-label",
-      "Close composition details"
-    );
-
-    details.prepend(closeButton);
-
-    closeButton.addEventListener("click", closeAll);
-
     // Open composition
 
     button.addEventListener("click", function () {
 
-      const wasOpen = work.classList.contains("is-expanded");
+  const wasOpen = work.classList.contains("is-expanded");
 
-      closeAll();
+  closeAll();
 
-      if (!wasOpen) {
+  if (!wasOpen) {
 
-        work.classList.add("is-expanded");
+    work.classList.add("is-expanded");
 
-        details.hidden = false;
+    details.hidden = false;
 
-        button.setAttribute("aria-expanded", "true");
+    button.setAttribute("aria-expanded", "true");
 
-      }
+  }
 
-    });
+});
 
   });
 
