@@ -154,57 +154,83 @@ permalink: /works
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2026"
+             data-instrumentation="Chamber">
 
       <button class="work-title" type="button">
-        TITLE
+        Scuffle
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+ <p>2026 <span style="color: green"> <span class="nav-dot"></span> </span> 8'</p>
+  <p><em>Bass clarinet, drumset, and double bass</em></p>
+  <p>Premiered by the <span style="color: green">Patsiaoura Ensemble</span> at the <span style="color: green">Reaching the Limits</span> festival in March, 2026 (L<small>ARNACA</small>, C<small>YPRUS</small>).</p>
+  <p>Commissioned by the <span style="color: green">Reaching the Limits</span> festival and <span style="color: green">CultureTones</span>.</p>
+  <p>Recording coming soon.</p>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2025"
+             data-instrumentation="Solo">
 
       <button class="work-title" type="button">
-        TITLE
+        Zagzig
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+  <p>2025, rev. 2026 <span style="color: green"> <span class="nav-dot"></span> </span> 4'</p>
+  <p><em>Modern harpsichord</em></p>
+  <p>Premiered by <span style="color: green">Ninon Hannecart-Ségal</span> in September 2026 at the <span style="color: green">Elisabeth Chojnacka Festival</span> (R<small>YBNA</small>, P<small>OLAND</small>).</p>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2025"
+             data-instrumentation="Solo">
 
       <button class="work-title" type="button">
-        TITLE
+        Bloom
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
-      </div>
+<p>2025 <span style="color: green"> <span class="nav-dot"></span> </span> 8'</p>
+  <p><em>Accordion</em></p>
+  <p>Premiered by <span style="color: green">Théo Ould</span> in November, 2025 (B<small>ERKELEY</small>, USA).</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/bloom-2025-for-accordion">
+  </iframe>      </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2025"
+             data-instrumentation="Ensemble">
 
       <button class="work-title" type="button">
-        TITLE
+        Thread
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+  <p>2025 <span style="color: green"> <span class="nav-dot"></span> </span> 14'</p>
+  <p><em>Flute, clarinet, violin, viola, violoncello, and piano</em></p>
+  <p>Premiered by <span style="color: green">Ensemble Linea, Jean-Philippe Wurtz</span> at the <span style="color: green">Festival aux Chandelles</span> in May, 2025 (S<small>AINTE-MARIE-AUX-MINES</small>, F<small>RANCE</small>).</p>
+  <p>Commissioned by the <span style="color: green">Royaumont Foundation</span> with the support of Christine Jolivet Erlih.</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/thread-2025-for-ensemble">
+  </iframe>
       </div>
 
     </article>
