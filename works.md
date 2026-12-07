@@ -70,9 +70,9 @@ permalink: /works
 
       <div class="work-details" hidden>
        <p>2026 <span style="color: green"> <span class="nav-dot"></span> </span> 6'</p>
-  <p><em>Violoncello</em></p>
-  <p>Premiered by <span style="color: green">Anna Grenzner</span> in November 2026 as part of <span style="color: green">Coincidence im Gespräch Vol.2</span> (G<small>RAZ</small>, A<small>USTRIA</small>).</p>
-  <p>Recording coming soon.</p>
+       <p><em>Violoncello</em></p>
+       <p>Premiered by <strong>Anna Grenzner</strong> in November 2026 as part of <strong>Coincidence im Gespräch Vol.2</strong> (G<small>RAZ</small>, A<small>USTRIA</small>).</p>
+       <p>Recording coming soon.</p>
       </div>
 
     </article>
@@ -87,9 +87,9 @@ permalink: /works
 
       <div class="work-details" hidden>
         <p>2026 <span style="color: green"> <span class="nav-dot"></span> </span> 7'</p>
-  <p><em>Mezzo-soprano, flute, violoncello, and piano</em></p>
-  <p>Wallace Stevens settings, from <em>Harmonium</em> (1923): Tea, From the Misery of Don Joost, Valley Candle, Gubbinal, and Tattoo.</p>
-  <p>Premiered by the <span style="color: green">United Instruments of Lucilin</span> and <span style="color: green">Clara Barbier Serrano</span> in November 2026 at the <span style="color: green">Rainy Days</span> festival (L<small>UXEMBOURG</small> C<small>ITY</small>, L<small>UXEMBOURG</small>).</p>
+        <p><em>Mezzo-soprano, flute, violoncello, and piano</em></p>
+        <p>Wallace Stevens settings, from <em>Harmonium</em> (1923): Tea, From the Misery of Don Joost, Valley Candle, Gubbinal, and Tattoo.</p>
+        <p>Premiered by the <strong>United Instruments of Lucilin</strong> and <strong>Clara Barbier Serrano</strong> in November 2026 at the <strong>Rainy Days</strong> festival (L<small>UXEMBOURG</small> C<small>ITY</small>, L<small>UXEMBOURG</small>).</p>
       </div>
 
     </article>
