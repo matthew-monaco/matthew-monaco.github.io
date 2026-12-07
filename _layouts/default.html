@@ -109,6 +109,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
+
 {% if page.url == "/works" %}
 
 <script>
@@ -152,42 +153,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   let currentMode = "chronological";
 
-  // Set up all composition panels
-
-  works.forEach(function (work) {
-
-    const button = work.querySelector(".work-title");
-    const details = work.querySelector(".work-details");
-
-    if (!button || !details) return;
-
-    details.hidden = true;
-
-    button.setAttribute("aria-expanded", "false");
-
-    // Open composition
-
-    button.addEventListener("click", function () {
-
-  const wasOpen = work.classList.contains("is-expanded");
-
-  closeAll();
-
-  if (!wasOpen) {
-
-    work.classList.add("is-expanded");
-
-    details.hidden = false;
-
-    button.setAttribute("aria-expanded", "true");
-
-  }
-
-});
-
-  });
-
-  // Close all panels
+  // Close all expanded compositions
 
   function closeAll() {
 
@@ -206,7 +172,48 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-  // Build category sections
+  // Set up composition click behaviour
+
+  works.forEach(function (work) {
+
+    const button = work.querySelector(".work-title");
+    const details = work.querySelector(".work-details");
+
+    if (!button || !details) return;
+
+    details.hidden = true;
+
+    button.setAttribute("aria-expanded", "false");
+
+    work.addEventListener("click", function (event) {
+
+      // Allow links inside descriptions to work normally
+
+      if (event.target.closest("a")) return;
+
+      const wasOpen = work.classList.contains("is-expanded");
+
+      // Close all compositions
+
+      closeAll();
+
+      // Clicking an already-open composition closes it
+
+      if (wasOpen) return;
+
+      // Expand selected composition
+
+      work.classList.add("is-expanded");
+
+      details.hidden = false;
+
+      button.setAttribute("aria-expanded", "true");
+
+    });
+
+  });
+
+  // Organize compositions into categories
 
   function renderWorks(mode) {
 
@@ -228,7 +235,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
       });
 
+      // Skip empty categories
+
       if (matchingWorks.length === 0) return;
+
+      // Create category section
 
       const section = document.createElement("section");
 
@@ -242,6 +253,8 @@ document.addEventListener("DOMContentLoaded", function () {
       const grid = document.createElement("div");
 
       grid.className = "works-grid";
+
+      // Add compositions
 
       matchingWorks.forEach(function (work) {
 
@@ -258,7 +271,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-  // Switch viewing modes
+  // Switch between viewing modes
 
   controls.forEach(function (button) {
 
@@ -294,6 +307,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 {% endif %}
+
 
 
   
