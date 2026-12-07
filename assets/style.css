@@ -561,7 +561,7 @@ details[open] > *:not(summary) {
   }
 
   #works-page .work-card {
-    min-height: 85px;
+    min-height: 35px;
     padding: 12px;
   }
 
