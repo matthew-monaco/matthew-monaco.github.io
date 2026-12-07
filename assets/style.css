@@ -303,14 +303,22 @@ details[open] > *:not(summary) {
 
 #works-page .works-mode {
   appearance: none;
+  -webkit-appearance: none;
+
   border: 1px solid var(--works-border);
+  border-radius: 6px;
+
   background: transparent;
   color: inherit;
+
   padding: 9px 16px;
   cursor: pointer;
-  font: inherit;
+
+  font-family: inherit;
   font-size: 0.9em;
-   font-weight: 700;
+  font-weight: 700;
+
+  overflow: hidden;
 
   transition: background 0.2s ease,
               color 0.2s ease,
