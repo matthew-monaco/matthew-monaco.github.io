@@ -373,9 +373,9 @@ details[open] > *:not(summary) {
 
 #works-page .works-mode:hover,
 #works-page .works-mode.active {
-  background: var(--works-green);
-  color: white;
-  border-color: var(--works-green);
+  background: #E7EFE9;
+  color: #228B22;
+  border-color: #416B50;
 }
 
 /* -----------------------------------------
