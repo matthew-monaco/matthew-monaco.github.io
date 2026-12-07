@@ -106,6 +106,187 @@ document.addEventListener("DOMContentLoaded", () => {
   </div>
 
 </footer>
+
+
+{% if page.url == "/works.html" %}
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const catalogue = document.getElementById("works-catalogue");
+
+  if (!catalogue) return;
+
+  const controls = document.querySelectorAll(
+    "#works-page .works-mode"
+  );
+
+  const works = Array.from(
+    catalogue.querySelectorAll(".work-card")
+  );
+
+  const categories = {
+    chronological: [
+      "Coming soon",
+      "2026",
+      "2025",
+      "2024",
+      "2023",
+      "2022",
+      "2021",
+      "2020",
+      "2019"
+    ],
+
+    instrumentation: [
+      "Coming soon",
+      "Orchestra and large ensemble (10 or more musicians)",
+      "Ensemble",
+      "Chamber",
+      "With voice",
+      "Solo",
+      "Solo with electronics"
+    ]
+  };
+
+  let currentMode = "chronological";
+
+  // Close every expanded composition
+
+  function closeAll() {
+
+    works.forEach(function (work) {
+
+      work.classList.remove("is-expanded");
+
+      const details = work.querySelector(".work-details");
+      const button = work.querySelector(".work-title");
+
+      details.hidden = true;
+      button.setAttribute("aria-expanded", "false");
+
+    });
+
+  }
+
+  // Set up the expandable panels
+
+  works.forEach(function (work) {
+
+    const button = work.querySelector(".work-title");
+    const details = work.querySelector(".work-details");
+
+    details.hidden = true;
+
+    button.setAttribute("aria-expanded", "false");
+
+    button.addEventListener("click", function () {
+
+      const wasOpen = work.classList.contains("is-expanded");
+
+      closeAll();
+
+      if (!wasOpen) {
+
+        work.classList.add("is-expanded");
+
+        details.hidden = false;
+
+        button.setAttribute("aria-expanded", "true");
+
+      }
+
+    });
+
+  });
+
+  // Organize compositions into categories
+
+  function renderWorks(mode) {
+
+    closeAll();
+
+    catalogue.innerHTML = "";
+
+    const categoryList = categories[mode];
+
+    const attribute = mode === "chronological"
+      ? "year"
+      : "instrumentation";
+
+    categoryList.forEach(function (category) {
+
+      const matchingWorks = works.filter(function (work) {
+
+        return work.dataset[attribute] === category;
+
+      });
+
+      // Don't display empty categories
+
+      if (matchingWorks.length === 0) return;
+
+      // Create category section
+
+      const section = document.createElement("section");
+      section.className = "works-section";
+
+      const heading = document.createElement("h2");
+      heading.className = "works-category";
+      heading.textContent = category;
+
+      const grid = document.createElement("div");
+      grid.className = "works-grid";
+
+      // Add compositions to the grid
+
+      matchingWorks.forEach(function (work) {
+        grid.appendChild(work);
+      });
+
+      section.appendChild(heading);
+      section.appendChild(grid);
+
+      catalogue.appendChild(section);
+
+    });
+
+  }
+
+  // Connect the two viewing modes
+
+  controls.forEach(function (button) {
+
+    button.addEventListener("click", function () {
+
+      const newMode = button.dataset.mode;
+
+      if (newMode === currentMode) return;
+
+      currentMode = newMode;
+
+      controls.forEach(function (control) {
+        control.classList.toggle(
+          "active",
+          control === button
+        );
+      });
+
+      renderWorks(currentMode);
+
+    });
+
+  });
+
+  // Initial view
+
+  renderWorks(currentMode);
+
+});
+</script>
+
+{% endif %}
+
   
 </body>
 </html>
