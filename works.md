@@ -36,7 +36,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-        <p>2027 <span style="color: green"> <span class="nav-dot"></span> </span> 5'</p>
+        <p>2027 ▪ 5'</p>
   <p><em>SATB choir</em></p>
   <p>Commissioned by <span style="color: green">Les Cris de Paris</span> as part of their program AVEC (Ateliers voix et composition). More details coming soon.</p>
       </div>
@@ -53,7 +53,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-          <p>2028 <span style="color: green"> <span class="nav-dot"></span> </span> 10'</p>
+          <p>2028 ▪ 10'</p>
   <p><em>Baritone and piano</em></p>
   <p>Song cycle. Details coming soon.</p>
       </div>
@@ -69,7 +69,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-       <p>2026 <span style="color: green"> <span class="nav-dot"></span> </span> 6'</p>
+       <p>2026 ▪ 6'</p>
        <p><em>Violoncello</em></p>
        <p>Premiered by <strong>Anna Grenzner</strong> in November 2026 as part of <strong>Coincidence im Gespräch Vol.2</strong> (G<small>RAZ</small>, A<small>USTRIA</small>).</p>
        <p>Recording coming soon.</p>
@@ -86,7 +86,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-        <p>2026 <span style="color: green"> <span class="nav-dot"></span> </span> 7'</p>
+        <p>2026 ▪ 7'</p>
         <p><em>Mezzo-soprano, flute, violoncello, and piano</em></p>
         <p>Wallace Stevens settings, from <em>Harmonium</em> (1923): Tea, From the Misery of Don Joost, Valley Candle, Gubbinal, and Tattoo.</p>
         <p>Premiered by the <strong>United Instruments of Lucilin</strong> and <strong>Clara Barbier Serrano</strong> in November 2026 at the <strong>Rainy Days</strong> festival (L<small>UXEMBOURG</small> C<small>ITY</small>, L<small>UXEMBOURG</small>).</p>
@@ -103,7 +103,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
- <p>2026 <span style="color: green"> <span class="nav-dot"></span> </span> 11'</p>
+ <p>2026 ▪ 11'</p>
   <p><em>Flute, oboe, clarinet, bassoon, French horn, trumpet, trombone, 2 percussionists, harp, 2 violins, viola, violoncello, and double bass</em></p>
   <p>To be premiered by the <span style="color: green">San Francisco Contemporary Music Players</span> in January 2027 in San Francisco.</p>
   <p>Commissioned by the <span style="color: green">ARTZenter Institute</span>.</p>      </div>
@@ -119,7 +119,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-<p>2026 <span style="color: green"> <span class="nav-dot"></span> </span> 7'</p>
+<p>2026 ▪ 7'</p>
   <p><em>Flute, violin, and piano</em></p>
   <p>Premiered by <span style="color: green">Hana Žvagen</span>, <span style="color: green">Bohdan Doroshenko</span>, and <span style="color: green">Francesco Campora</span> as part of <span style="color: green">Bled Contemporary Music Week</span> in June, 2026 (B<small>LED</small>, S<small>LOVENIA</small>).</p>
     <iframe
@@ -143,7 +143,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-        <p>2026 <span style="color: green"> <span class="nav-dot"></span> </span> 8'</p>
+        <p>2026 ▪ 8'</p>
   <p><em>Soprano</em></p>
   <p>Premiered by <span style="color: green">Maria Eleonora Caminada</span> in May, 2026 (M<small>ILAN</small>, I<small>TALY</small>).</p>
   <p>Recording coming soon.</p>
@@ -160,7 +160,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
- <p>2026 <span style="color: green"> <span class="nav-dot"></span> </span> 8'</p>
+ <p>2026 ▪ 8'</p>
   <p><em>Bass clarinet, drumset, and double bass</em></p>
   <p>Premiered by the <span style="color: green">Patsiaoura Ensemble</span> at the <span style="color: green">Reaching the Limits</span> festival in March, 2026 (L<small>ARNACA</small>, C<small>YPRUS</small>).</p>
   <p>Commissioned by the <span style="color: green">Reaching the Limits</span> festival and <span style="color: green">CultureTones</span>.</p>
@@ -178,7 +178,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2025, rev. 2026 <span style="color: green"> <span class="nav-dot"></span> </span> 4'</p>
+  <p>2025, rev. 2026 ▪ 4'</p>
   <p><em>Modern harpsichord</em></p>
   <p>Premiered by <span style="color: green">Ninon Hannecart-Ségal</span> in September 2026 at the <span style="color: green">Elisabeth Chojnacka Festival</span> (R<small>YBNA</small>, P<small>OLAND</small>).</p>
       </div>
@@ -194,7 +194,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-<p>2025 <span style="color: green"> <span class="nav-dot"></span> </span> 8'</p>
+<p>2025 ▪ 8'</p>
   <p><em>Accordion</em></p>
   <p>Premiered by <span style="color: green">Théo Ould</span> in November, 2025 (B<small>ERKELEY</small>, USA).</p>
   <iframe
@@ -217,7 +217,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2025 <span style="color: green"> <span class="nav-dot"></span> </span> 14'</p>
+  <p>2025 ▪ 14'</p>
   <p><em>Flute, clarinet, violin, viola, violoncello, and piano</em></p>
   <p>Premiered by <span style="color: green">Ensemble Linea, Jean-Philippe Wurtz</span> at the <span style="color: green">Festival aux Chandelles</span> in May, 2025 (S<small>AINTE-MARIE-AUX-MINES</small>, F<small>RANCE</small>).</p>
   <p>Commissioned by the <span style="color: green">Royaumont Foundation</span> with the support of Christine Jolivet Erlih.</p>
@@ -242,7 +242,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-<p>2024 <span style="color: green"> <span class="nav-dot"></span> </span> 8'</p>
+<p>2024 ▪ 8'</p>
   <p><em>Contrabass clarinet and electronics</em></p>
   <p>Premiered by <span style="color: green">Alain Billard</span> at the <span style="color: green">ManiFeste</span> festival at <span style="color: green">Ircam</span> in June, 2024 (P<small>ARIS</small>, F<small>RANCE</small>).</p>
   <iframe
@@ -265,7 +265,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2024 <span style="color: green"> <span class="nav-dot"></span> </span> 9'</p>
+  <p>2024 ▪ 9'</p>
   <p><em>String quartet</em></p>
   <p>Premiered by the <span style="color: green">Del Sol Quartet</span> in April, 2024 (B<small>ERKELEY</small>, USA).</p>
   <iframe
@@ -288,7 +288,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
- <p>2023 <span style="color: green"> <span class="nav-dot"></span> </span> 12'</p>
+ <p>2023 ▪ 12'</p>
   <p><em>Flute, clarinet, violin, viola, violoncello, and piano</em></p>
   <p>Premiered by <span style="color: green">Ensemble l’Itinéraire, David Milnes</span> in October 2023 (B<small>ERKELEY</small>, USA).</p>
   <iframe
@@ -312,7 +312,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2023 <span style="color: green"> <span class="nav-dot"></span> </span> 10'</p>
+  <p>2023 ▪ 10'</p>
   <p><em>Flute, oboe, clarinet, trombone, violin, viola, and violoncello</em></p>
   <p>Premiered by <span style="color: green">Ensemble Court-circuit, Jean Deroyer</span> as part of <span style="color: green">Voix Nouvelles</span> at the Royaumont Abbey in September 2023 (A<small>SNIERES-SUR-OISE</small>, F<small>RANCE</small>).</p>
   <iframe
@@ -336,7 +336,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2023 <span style="color: green"> <span class="nav-dot"></span> </span> 8'</p>
+  <p>2023 ▪ 8'</p>
   <p><em>Double bass and electronics</em></p>
   <p>Premiered by <span style="color: green">Richard Worn</span> in April 2023 (B<small>ERKELEY</small>, USA).</p>
       </div>
@@ -352,7 +352,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2022 <span style="color: green"> <span class="nav-dot"></span> </span> 23'</p>
+  <p>2022 ▪ 23'</p>
   <p><em>20 musicians</em></p>
   <p>Premiered by <span style="color: green">l'Orchestre des lauréats du Conservatoire (CNSMDP), Jean Deroyer</span> in September 2022 (P<small>ARIS</small>, F<small>RANCE</small>).</p>
       </div>
@@ -368,7 +368,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2022 <span style="color: green"> <span class="nav-dot"></span> </span> 14'</p>
+  <p>2022 ▪ 14'</p>
   <p><em>Alto saxophone and electronics</em></p>
   <p>Premiered by by <span style="color: green">Iñaki Bermudez</span> in March 2022 (P<font size="2">ARIS</font>, F<small>RANCE</small>).</p>
       </div>
@@ -384,7 +384,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-<p>2021 <span style="color: green"> <span class="nav-dot"></span> </span> 10'</p>
+<p>2021 ▪ 10'</p>
   <p><em>Contrabass clarinet, 2 percussionists, harp, piano, accordion, 2 violins, 2 violas, violoncello, and double bass</em></p>
   <p>Premiered by <span style="color: green">Ensemble intercontemporain, Léo Margue</span> in November 2021 (P<small>ARIS</small>, F<small>RANCE</small>).</p>
   <iframe
@@ -407,7 +407,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
- <p>2021 <span style="color: green"> <span class="nav-dot"></span> </span> 11'</p>
+ <p>2021 ▪ 11'</p>
   <p><em>Alto saxophone</em></p>
   <p>Premiered by <span style="color: green">Iñaki Bermudez</span> in May 2021 (P<small>ARIS</small>, F<small>RANCE</small>).</p>
   <iframe
@@ -431,7 +431,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2020 <span style="color: green"> <span class="nav-dot"></span> </span> 13'</p>
+  <p>2020 ▪ 13'</p>
   <p><em>Flute, bass clarinet, alto saxophone, French horn, trombone, percussion, 2 violins, viola, violoncello, and double bass</em></p>
   <p>Premiered by <span style="color: green">Ensemble intercontemporain, Léo Margue</span> in January 2021 (P<small>ARIS</small>, F<small>RANCE</small>).</p>
   <iframe
@@ -455,7 +455,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2019 <span style="color: green"> <span class="nav-dot"></span> </span> 23'</p>
+  <p>2019 ▪ 23'</p>
   <p><em>Flute, clarinet, percussion, piano, violin, violoncello, double bass, and baritone solo</em></p>
   <p>Premiered by <span style="color: green">Alinéa, Ty Bouque, Tristan Rais-Sherman</span> in January 2020 (B<small">OSTON</small>, USA).</p>
   <iframe
@@ -479,7 +479,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2019 <span style="color: green"> <span class="nav-dot"></span> </span> 8'</p>
+  <p>2019 ▪ 8'</p>
   <p><em>Clarinet, violin, viola, and double bass</em></p>
   <p>Premiered by the <span style="color: green">Callithumpian Consort, Stephen Drury</span> in November 2019 (B<small>OSTON</small>, USA).</p>
   <iframe
@@ -503,7 +503,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2019 <span style="color: green"> <span class="nav-dot"></span> </span> 10'</p>
+  <p>2019 ▪ 10'</p>
   <p><em>Violin, violoncello, and piano</em></p>
   <p>Premiered by the <span style="color: green">Brouwer Trio</span> at the <span style="color: green">VIPA Festival</span> in July 2019 (V<small>ALENCIA</small>, S<small>PAIN</small>).</p>
   <iframe
@@ -527,7 +527,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2019 <span style="color: green"> <span class="nav-dot"></span> </span> 10'</p>
+  <p>2019 ▪ 10'</p>
   <p><em>Flute and violoncello</em></p>
   <p>Premiered by members of <span style="color: green">Ensemble Linea</span> at the <span style="color: green">Etchings Festival</span> in June 2019 (A<small>UVILLAR</small>, F<small>RANCE</small>).</p>
   <iframe
@@ -551,7 +551,7 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-  <p>2019, rev. 2026 <span style="color: green"> <span class="nav-dot"></span> </span> 12'</p>
+  <p>2019, rev. 2026  12'</p>
   <p><em>Orchestra (2.2.2.2 / 2.2.2 / timp+1 / pno / strings)</em></p>
   <p>Premiered by the <span style="color: green">NEC Philharmonic, David Loebel</span> in May 2019 (B<small>OSTON</small>, USA).</p>
       </div>
