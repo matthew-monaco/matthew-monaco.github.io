@@ -295,6 +295,8 @@ details[open] > *:not(summary) {
 
 #works-page .works-controls {
   display: flex;
+  justify-content: center;
+  align-items: center;
   gap: 8px;
   margin: 25px 0 35px;
 }
