@@ -446,8 +446,8 @@ details[open] > *:not(summary) {
               background 0.2s ease;
 }
 
-#works-page .work-title:hover,
-#works-page .work-title:focus-visible {
+#works-page .work-card:hover .work-title,
+#works-page .work-card:focus-within .work-title {
   color: var(--works-green);
   background: var(--works-highlight);
   outline: none;
@@ -463,7 +463,7 @@ details[open] > *:not(summary) {
 
   left: 0;
   width: calc(200% + var(--works-gap));
-  height: calc(200% + var(--works-gap));
+  height: 100%;
 
   box-sizing: border-box;
   padding: 22px;
