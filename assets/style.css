@@ -552,3 +552,49 @@ details[open] > *:not(summary) {
   }
 
 }
+
+
+/* =========================================
+   WORKS PAGE - PANEL FIXES
+   ========================================= */
+
+/* Ensure hidden panels stay hidden */
+
+#works-page .work-details[hidden] {
+  display: none !important;
+}
+
+/* Close button */
+
+#works-page .work-close {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+
+  border: none;
+  background: transparent;
+
+  color: #244b37;
+  font-family: inherit;
+  font-size: 25px;
+
+  cursor: pointer;
+  line-height: 1;
+  padding: 2px 6px;
+}
+
+#works-page .work-close:hover {
+  background: rgba(36, 75, 55, 0.1);
+  color: #244b37;
+}
+
+/* Make sure the expanded composition overlays its neighbours */
+
+#works-page .work-card.is-expanded {
+  z-index: 100;
+}
+
+#works-page .works-grid {
+  position: relative;
+  overflow: visible;
+}
