@@ -41,41 +41,22 @@ permalink: /works
         <p>Commissioned by the <span style="color: green">ARTZenter Institute</span>.</p>
       </div>
 
-    </article>
-
-
-    <article class="work-card"
-             data-year="2025"
-             data-instrumentation="Orchestra and large ensemble (10 or more musicians)">
-
-      <button class="work-title" type="button">
-        Orchestral Work
-      </button>
-
-      <div class="work-details" hidden>
-        <p><strong>Year:</strong> 2025</p>
-        <p><strong>Instrumentation:</strong> Orchestra</p>
-        <p><strong>First performance:</strong> To be announced</p>
-        <p><strong>Recording:</strong> To be added</p>
-        <p>Additional information goes here.</p>
-      </div>
+FROM HERE!!!!!!!!!
 
     </article>
 
-
     <article class="work-card"
-             data-year="2024"
-             data-instrumentation="Solo">
+             data-year="Coming soon"
+             data-instrumentation="Coming soon">
 
       <button class="work-title" type="button">
-        Solo Piece
+        New work for choir
       </button>
 
       <div class="work-details" hidden>
-        <p><strong>Year:</strong> 2024</p>
-        <p><strong>Instrumentation:</strong> Solo</p>
-        <p><strong>First performance:</strong> Performer, venue, date</p>
-        <p><strong>Recording:</strong> Link or recording information</p>
+        <p>2027 <span style="color: green"> <span class="nav-dot"></span> </span> 5'</p>
+  <p><em>SATB choir</em></p>
+  <p>Commissioned by <span style="color: green">Les Cris de Paris</span> as part of their program AVEC (Ateliers voix et composition). More details coming soon.</p>
       </div>
 
     </article>
@@ -83,19 +64,369 @@ permalink: /works
 
     <article class="work-card"
              data-year="Coming soon"
-             data-instrumentation="Ensemble">
+             data-instrumentation="Coming soon">
 
       <button class="work-title" type="button">
-        Upcoming Composition
+        New work for baritone and pian
       </button>
 
       <div class="work-details" hidden>
-        <p><strong>Status:</strong> Coming soon</p>
-        <p><strong>Instrumentation:</strong> Ensemble</p>
-        <p>Further information coming soon.</p>
+          <p>2028 <span style="color: green"> <span class="nav-dot"></span> </span> 10'</p>
+  <p><em>Baritone and piano</em></p>
+  <p>Song cycle. Details coming soon.</p>
+      </div>
+
+    </article>    
+
+    <article class="work-card"
+             data-year="2026"
+             data-instrumentation="Solo">
+
+      <button class="work-title" type="button">
+        Schmear
+      </button>
+
+      <div class="work-details" hidden>
+       <p>2026 <span style="color: green"> <span class="nav-dot"></span> </span> 6'</p>
+  <p><em>Violoncello</em></p>
+  <p>Premiered by <span style="color: green">Anna Grenzner</span> in November 2026 as part of <span style="color: green">Coincidence im Gespräch Vol.2</span> (G<small>RAZ</small>, A<small>USTRIA</small>).</p>
+  <p>Recording coming soon.</p>
       </div>
 
     </article>
+    
+    <article class="work-card"
+             data-year="2026"
+             data-instrumentation="With voice">
+
+      <button class="work-title" type="button">
+        That Strange Flower, the Sun
+      </button>
+
+      <div class="work-details" hidden>
+        <p>2026 <span style="color: green"> <span class="nav-dot"></span> </span> 7'</p>
+  <p><em>Mezzo-soprano, flute, violoncello, and piano</em></p>
+  <p>Wallace Stevens settings, from <em>Harmonium</em> (1923): Tea, From the Misery of Don Joost, Valley Candle, Gubbinal, and Tattoo.</p>
+  <p>Premiered by the <span style="color: green">United Instruments of Lucilin</span> and <span style="color: green">Clara Barbier Serrano</span> in November 2026 at the <span style="color: green">Rainy Days</span> festival (L<small>UXEMBOURG</small> C<small>ITY</small>, L<small>UXEMBOURG</small>).</p>
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="TBD"
+             data-instrumentation="TBD)">
+
+      <button class="work-title" type="button">
+        TITLE
+      </button>
+
+      <div class="work-details" hidden>
+        PIECE INFO
+      </div>
+
+    </article>
+    
+
+
+
+
+
+
+
 
     <!-- ================================= -->
     <!-- END OF COMPOSITIONS               -->
