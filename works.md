@@ -236,211 +236,326 @@ permalink: /works
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2024"
+             data-instrumentation="Solo with electronics">
 
       <button class="work-title" type="button">
-        TITLE
+        Blur
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+<p>2024 <span style="color: green"> <span class="nav-dot"></span> </span> 8'</p>
+  <p><em>Contrabass clarinet and electronics</em></p>
+  <p>Premiered by <span style="color: green">Alain Billard</span> at the <span style="color: green">ManiFeste</span> festival at <span style="color: green">Ircam</span> in June, 2024 (P<small>ARIS</small>, F<small>RANCE</small>).</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/blur">
+  </iframe>      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="2024"
+             data-instrumentation="Chamber">
+
+      <button class="work-title" type="button">
+        Fits and Starts
+      </button>
+
+      <div class="work-details" hidden>
+  <p>2024 <span style="color: green"> <span class="nav-dot"></span> </span> 9'</p>
+  <p><em>String quartet</em></p>
+  <p>Premiered by the <span style="color: green">Del Sol Quartet</span> in April, 2024 (B<small>ERKELEY</small>, USA).</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/fits_and_starts">
+  </iframe>      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="2023"
+             data-instrumentation="Ensemble">
+
+      <button class="work-title" type="button">
+        Split
+      </button>
+
+      <div class="work-details" hidden>
+ <p>2023 <span style="color: green"> <span class="nav-dot"></span> </span> 12'</p>
+  <p><em>Flute, clarinet, violin, viola, violoncello, and piano</em></p>
+  <p>Premiered by <span style="color: green">Ensemble l’Itinéraire, David Milnes</span> in October 2023 (B<small>ERKELEY</small>, USA).</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/split-2023-for-ensemble">
+  </iframe>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2023"
+             data-instrumentation="Ensemble">
 
       <button class="work-title" type="button">
-        TITLE
+        Mesh
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+  <p>2023 <span style="color: green"> <span class="nav-dot"></span> </span> 10'</p>
+  <p><em>Flute, oboe, clarinet, trombone, violin, viola, and violoncello</em></p>
+  <p>Premiered by <span style="color: green">Ensemble Court-circuit, Jean Deroyer</span> as part of <span style="color: green">Voix Nouvelles</span> at the Royaumont Abbey in September 2023 (A<small>SNIERES-SUR-OISE</small>, F<small>RANCE</small>).</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/mesh-2023-for-ensemble">
+  </iframe>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2023"
+             data-instrumentation="Solo with electronics">
 
       <button class="work-title" type="button">
-        TITLE
+        A ritual, maybe
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+  <p>2023 <span style="color: green"> <span class="nav-dot"></span> </span> 8'</p>
+  <p><em>Double bass and electronics</em></p>
+  <p>Premiered by <span style="color: green">Richard Worn</span> in April 2023 (B<small>ERKELEY</small>, USA).</p>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2022"
+             data-instrumentation="Large ensemble (10 or more musicians)">
 
       <button class="work-title" type="button">
-        TITLE
+        Stray
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+  <p>2022 <span style="color: green"> <span class="nav-dot"></span> </span> 23'</p>
+  <p><em>20 musicians</em></p>
+  <p>Premiered by <span style="color: green">l'Orchestre des lauréats du Conservatoire (CNSMDP), Jean Deroyer</span> in September 2022 (P<small>ARIS</small>, F<small>RANCE</small>).</p>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2022"
+             data-instrumentation="Solo with electronics">
 
       <button class="work-title" type="button">
-        TITLE
+        Tessellated
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+  <p>2022 <span style="color: green"> <span class="nav-dot"></span> </span> 14'</p>
+  <p><em>Alto saxophone and electronics</em></p>
+  <p>Premiered by by <span style="color: green">Iñaki Bermudez</span> in March 2022 (P<font size="2">ARIS</font>, F<small>RANCE</small>).</p>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2021"
+             data-instrumentation="Large ensemble (10 or more musicians)">
 
       <button class="work-title" type="button">
-        TITLE
+        Spirals, Orbits, and Circular Paths
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+<p>2021 <span style="color: green"> <span class="nav-dot"></span> </span> 10'</p>
+  <p><em>Contrabass clarinet, 2 percussionists, harp, piano, accordion, 2 violins, 2 violas, violoncello, and double bass</em></p>
+  <p>Premiered by <span style="color: green">Ensemble intercontemporain, Léo Margue</span> in November 2021 (P<small>ARIS</small>, F<small>RANCE</small>).</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/spirals-orbits-and-circular-paths-2021-for-ensemble">
+  </iframe>      </div>
+
+    </article>
+    
+    <article class="work-card"
+             data-year="2021"
+             data-instrumentation="Solo">
+
+      <button class="work-title" type="button">
+        Tessellate
+      </button>
+
+      <div class="work-details" hidden>
+ <p>2021 <span style="color: green"> <span class="nav-dot"></span> </span> 11'</p>
+  <p><em>Alto saxophone</em></p>
+  <p>Premiered by <span style="color: green">Iñaki Bermudez</span> in May 2021 (P<small>ARIS</small>, F<small>RANCE</small>).</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/tessellate-2021-for-alto-saxophone">
+  </iframe>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2020"
+             data-instrumentation="Large ensemble (10 or more musicians)">
 
       <button class="work-title" type="button">
-        TITLE
+        Scaling
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+  <p>2020 <span style="color: green"> <span class="nav-dot"></span> </span> 13'</p>
+  <p><em>Flute, bass clarinet, alto saxophone, French horn, trombone, percussion, 2 violins, viola, violoncello, and double bass</em></p>
+  <p>Premiered by <span style="color: green">Ensemble intercontemporain, Léo Margue</span> in January 2021 (P<small>ARIS</small>, F<small>RANCE</small>).</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/scaling-2020-ensemble">
+  </iframe>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2019"
+             data-instrumentation="With voice">
 
       <button class="work-title" type="button">
-        TITLE
+        Flux
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+  <p>2019 <span style="color: green"> <span class="nav-dot"></span> </span> 23'</p>
+  <p><em>Flute, clarinet, percussion, piano, violin, violoncello, double bass, and baritone solo</em></p>
+  <p>Premiered by <span style="color: green">Alinéa, Ty Bouque, Tristan Rais-Sherman</span> in January 2020 (B<small">OSTON</small>, USA).</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/flux-2019-for-baritone-and-ensemble">
+  </iframe>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2019"
+             data-instrumentation="Chamber">
 
       <button class="work-title" type="button">
-        TITLE
+        Quartet
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+  <p>2019 <span style="color: green"> <span class="nav-dot"></span> </span> 8'</p>
+  <p><em>Clarinet, violin, viola, and double bass</em></p>
+  <p>Premiered by the <span style="color: green">Callithumpian Consort, Stephen Drury</span> in November 2019 (B<small>OSTON</small>, USA).</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/quartet-2019-for-clarinet-violin-viola-and-double-bass">
+  </iframe>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2019"
+             data-instrumentation="Chamber">
 
       <button class="work-title" type="button">
-        TITLE
+        Piano Trio
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+  <p>2019 <span style="color: green"> <span class="nav-dot"></span> </span> 10'</p>
+  <p><em>Violin, violoncello, and piano</em></p>
+  <p>Premiered by the <span style="color: green">Brouwer Trio</span> at the <span style="color: green">VIPA Festival</span> in July 2019 (V<small>ALENCIA</small>, S<small>PAIN</small>).</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/piano-trio-2020">
+  </iframe>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2019"
+             data-instrumentation="Chamber">
 
       <button class="work-title" type="button">
-        TITLE
+        Duo
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
+  <p>2019 <span style="color: green"> <span class="nav-dot"></span> </span> 10'</p>
+  <p><em>Flute and violoncello</em></p>
+  <p>Premiered by members of <span style="color: green">Ensemble Linea</span> at the <span style="color: green">Etchings Festival</span> in June 2019 (A<small>UVILLAR</small>, F<small>RANCE</small>).</p>
+  <iframe
+    width="100%"
+    height="166"
+    scrolling="no"
+    frameborder="no"
+    allow="autoplay"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/matthewtmonaco/duo-2019-for-flute-and-cello">
+  </iframe>
       </div>
 
     </article>
     
     <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
+             data-year="2019"
+             data-instrumentation="Large ensemble (10 or more musicians)">
 
       <button class="work-title" type="button">
-        TITLE
+        Sunbreak
       </button>
 
       <div class="work-details" hidden>
-        PIECE INFO
-      </div>
-
-    </article>
-    
-    <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
-
-      <button class="work-title" type="button">
-        TITLE
-      </button>
-
-      <div class="work-details" hidden>
-        PIECE INFO
-      </div>
-
-    </article>
-    
-    <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
-
-      <button class="work-title" type="button">
-        TITLE
-      </button>
-
-      <div class="work-details" hidden>
-        PIECE INFO
-      </div>
-
-    </article>
-    
-    <article class="work-card"
-             data-year="TBD"
-             data-instrumentation="TBD)">
-
-      <button class="work-title" type="button">
-        TITLE
-      </button>
-
-      <div class="work-details" hidden>
-        PIECE INFO
+  <p>2019, rev. 2026 <span style="color: green"> <span class="nav-dot"></span> </span> 12'</p>
+  <p><em>Orchestra (2.2.2.2 / 2.2.2 / timp+1 / pno / strings)</em></p>
+  <p>Premiered by the <span style="color: green">NEC Philharmonic, David Loebel</span> in May 2019 (B<small>OSTON</small>, USA).</p>
       </div>
 
     </article>
