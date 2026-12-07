@@ -98,7 +98,7 @@ permalink: /works
     
     <article class="work-card"
              data-year="2026"
-             data-instrumentation="Large ensemble (10 or more musicians)">
+             data-instrumentation="Orchestra and large ensemble (10 or more musicians)">
 
       <button class="work-title" type="button">
         Ping-Pong
@@ -347,7 +347,7 @@ permalink: /works
     
     <article class="work-card"
              data-year="2022"
-             data-instrumentation="Large ensemble (10 or more musicians)">
+             data-instrumentation="Orchestra and large ensemble (10 or more musicians)">
 
       <button class="work-title" type="button">
         Stray
@@ -379,7 +379,7 @@ permalink: /works
     
     <article class="work-card"
              data-year="2021"
-             data-instrumentation="Large ensemble (10 or more musicians)">
+             data-instrumentation="Orchestra and large ensemble (10 or more musicians)">
 
       <button class="work-title" type="button">
         Spirals, Orbits, and Circular Paths
@@ -426,7 +426,7 @@ permalink: /works
     
     <article class="work-card"
              data-year="2020"
-             data-instrumentation="Large ensemble (10 or more musicians)">
+             data-instrumentation="Orchestra and large ensemble (10 or more musicians)">
 
       <button class="work-title" type="button">
         Scaling
@@ -546,7 +546,7 @@ permalink: /works
     
     <article class="work-card"
              data-year="2019"
-             data-instrumentation="Large ensemble (10 or more musicians)">
+             data-instrumentation="Orchestra and large ensemble (10 or more musicians)">
 
       <button class="work-title" type="button">
         Sunbreak
