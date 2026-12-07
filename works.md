@@ -6,8 +6,6 @@ permalink: /works
 
 <div id="works-page">
 
-  <h1>Works</h1>
-
   <div class="works-controls">
     <button class="works-mode active"
             data-mode="chronological">
