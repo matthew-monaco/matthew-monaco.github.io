@@ -574,3 +574,21 @@ details[open] > *:not(summary) {
   position: relative;
   overflow: visible;
 }
+
+/* Expanded rectangle */
+
+#works-page .work-card.is-expanded {
+  z-index: 100;
+}
+
+/* Make the entire square feel interactive */
+
+#works-page .work-card {
+  cursor: pointer;
+}
+
+/* Keep information panel above neighbouring squares */
+
+#works-page .work-details {
+  cursor: pointer;
+}
