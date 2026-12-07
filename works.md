@@ -35,10 +35,10 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-        <p><strong>Year:</strong> 2026</p>
-        <p><strong>Instrumentation:</strong>Flute, oboe, clarinet, bassoon, French horn, trumpet, trombone, 2 percussionists, harp, 2 violins, viola, violoncello, and double bass</p>
-        <p><strong>First performance:</strong>To be premiered by the San Francisco Contemporary Music Players in January 2027 in San Francisco.</p>
-        <p>Commissioned by the ARTZenter Institute.</p>
+        <p>2026 <span style="color: green"> <span class="nav-dot"></span> </span> 11'</p>
+        <p><em>Flute, oboe, clarinet, bassoon, French horn, trumpet, trombone, 2 percussionists, harp, 2 violins, viola, violoncello, and double bass</em></p>
+        <p>To be premiered by the <span style="color: green">San Francisco Contemporary Music Players</span> in January 2027 in San Francisco.</p>
+        <p>Commissioned by the <span style="color: green">ARTZenter Institute</span>.</p>
       </div>
 
     </article>
