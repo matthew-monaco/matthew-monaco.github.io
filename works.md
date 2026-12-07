@@ -49,7 +49,7 @@ permalink: /works
              data-instrumentation="Coming soon">
 
       <button class="work-title" type="button">
-        New work for baritone and pian
+        New work for baritone and piano
       </button>
 
       <div class="work-details" hidden>
