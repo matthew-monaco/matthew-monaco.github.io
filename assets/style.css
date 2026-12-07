@@ -417,7 +417,7 @@ details[open] > *:not(summary) {
   height: auto;
 
   border: 1px solid var(--works-border);
-  padding: 18px;
+  padding: 8px 14px;
 
   display: flex;
   flex-direction: column;
@@ -560,10 +560,10 @@ details[open] > *:not(summary) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  #works-page .work-card {
-    min-height: 35px;
-    padding: 12px;
-  }
+#works-page .work-card {
+  min-height: 85px;
+  padding: 7px 10px;
+}
 
   #works-page .work-card.is-expanded {
     min-height: 150px;
