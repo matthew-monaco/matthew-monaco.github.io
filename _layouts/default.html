@@ -19,7 +19,7 @@
     <span class="header-subtitle">COMPOSER</span>
   </a>
 
-  <hr class="divider" />
+  <div class="score-line" id="header-score"></div>
 
   <div class="nav-wrap">
     <nav class="site-nav">
@@ -71,7 +71,7 @@
     </a>
   </div>
 
-  <hr class="divider" />
+  <div class="score-line" id="header-score"></div>
   
   <div class="footer-text">
     © Matthew Monaco. Updated December 2026.
@@ -404,7 +404,7 @@ document.addEventListener("DOMContentLoaded", function () {
 {% endif %}
 
 
-
+<script src="{{ '/assets/js/generative-score.js' | relative_url }}"></script>
   
 </body>
 </html>
