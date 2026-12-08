@@ -45,9 +45,9 @@ function createHarmonicNotehead(x, centerY, size) {
   const scale = size / 507;
 
   // Centre the original 507 x 507 SVG viewport
-  notehead.setAttribute(
-    "transform",
-    `translate(${x}, ${centerY}) scale(${scale})`
+    notehead.setAttribute(
+      "transform",
+      `translate(${x}, ${centerY}) scale(${scale}) translate(-253.5, -253.5)`
   );
 
   // Preserve the original SVG group transformation
@@ -82,6 +82,8 @@ function createHarmonicNotehead(x, centerY, size) {
 
   });
 
+  notehead.appendChild(artwork);
+  
 // DEBUG: mark the calculated centre
 
 const marker = document.createElementNS(
@@ -97,8 +99,6 @@ marker.setAttribute("stroke", "none");
 
 notehead.appendChild(marker);
   
-  notehead.appendChild(artwork);
-
   return notehead;
   
 }
