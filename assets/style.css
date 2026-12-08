@@ -691,3 +691,9 @@ transition:
 
 }
 
+/* Small caps */
+
+.small-caps {
+  font-variant: small-caps;
+  font-variant-caps: small-caps;
+}
