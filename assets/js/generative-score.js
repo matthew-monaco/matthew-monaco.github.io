@@ -36,6 +36,9 @@
 
     const zoneWidth = isMobile ? 100 : 200;
 
+    const MIN_SPACING = 12;
+    const MAX_ATTEMPTS = 30;
+
     const zones = [
       { min: 5, max: zoneWidth - 5 },
       { min: WIDTH - zoneWidth + 5, max: WIDTH - 5 }
@@ -67,72 +70,94 @@
 
     svg.appendChild(line);
 
-    // Generate marks in both edge zones
 
-    zones.forEach(function (zone) {
+// Generate marks in both edge zones
 
-      const clusterCount = Math.floor(random(1, 3));
+zones.forEach(function (zone) {
 
-      for (let c = 0; c < clusterCount; c++) {
+  const clusterCount = Math.floor(random(1, 3));
 
-        const center = random(zone.min, zone.max);
-        const markCount = Math.floor(random(2, 4));
+  // Remember all generated horizontal positions
+  const positions = [];
 
-        for (let i = 0; i < markCount; i++) {
+  function getSpacedPosition() {
 
-          const x = Math.max(
-            zone.min,
-            Math.min(zone.max, center + random(-15, 15))
-          );
+    for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
 
-          const h = random(12, 38);
+      const x = random(zone.min, zone.max);
 
-          const top = BASELINE - h * random(0.4, 1);
-          const bottom = BASELINE + h * random(0.2, 1);
+      const isSpaced = positions.every(function (existing) {
+        return Math.abs(x - existing) >= MIN_SPACING;
+      });
 
-          const mark = document.createElementNS(
-            "http://www.w3.org/2000/svg",
-            "path"
-          );
-
-          mark.setAttribute(
-            "d",
-            `M${x} ${top} V${bottom}`
-          );
-
-          svg.appendChild(mark);
-
-        }
+      if (isSpaced) {
+        positions.push(x);
+        return x;
       }
 
-      // Isolated dots
+    }
 
-      const dotCount = Math.floor(random(0, 2));
+    return null;
+  }
 
-      for (let i = 0; i < dotCount; i++) {
+  // Generate clusters
 
-        const dot = document.createElementNS(
-          "http://www.w3.org/2000/svg",
-          "circle"
-        );
+  for (let c = 0; c < clusterCount; c++) {
 
-        dot.setAttribute(
-          "cx",
-          random(zone.min, zone.max)
-        );
+    const markCount = Math.floor(random(2, 4));
 
-        dot.setAttribute("cy", BASELINE);
-        dot.setAttribute("r", random(1.5, 3));
+    for (let i = 0; i < markCount; i++) {
 
-        svg.appendChild(dot);
+      const x = getSpacedPosition();
 
-      }
+      if (x === null) continue;
 
-    });
+      const h = random(12, 38);
 
-    return svg;
+      const top = BASELINE - h * random(0.4, 1);
+      const bottom = BASELINE + h * random(0.2, 1);
+
+      const mark = document.createElementNS(
+        "http://www.w3.org/2000/svg",
+        "path"
+      );
+
+      mark.setAttribute(
+        "d",
+        `M${x} ${top} V${bottom}`
+      );
+
+      svg.appendChild(mark);
+
+    }
 
   }
+
+  // Generate isolated dots
+
+  const dotCount = Math.floor(random(0, 2));
+
+  for (let i = 0; i < dotCount; i++) {
+
+    const x = getSpacedPosition();
+
+    if (x === null) continue;
+
+    const dot = document.createElementNS(
+      "http://www.w3.org/2000/svg",
+      "circle"
+    );
+
+    dot.setAttribute("cx", x);
+    dot.setAttribute("cy", BASELINE);
+    dot.setAttribute("r", random(1.5, 3));
+
+    svg.appendChild(dot);
+
+  }
+
+});
+
 
   // =====================================
   // ANIMATE EACH SCORE CONTAINER
