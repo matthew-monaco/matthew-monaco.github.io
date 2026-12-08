@@ -200,30 +200,30 @@ function createHarmonicNotehead(x, centerY, size) {
 
       const positions = [];
 
-      function getSpacedPosition() {
+function getSpacedPosition(minSpacing = MIN_SPACING) {
 
-        for (
-          let attempt = 0;
-          attempt < MAX_ATTEMPTS;
-          attempt++
-        ) {
+  for (
+    let attempt = 0;
+    attempt < MAX_ATTEMPTS;
+    attempt++
+  ) {
 
-          const x = random(cluster.start, cluster.end);
+    const x = random(cluster.start, cluster.end);
 
-          const isSpaced = positions.every(function (existing) {
-            return Math.abs(x - existing) >= MIN_SPACING;
-          });
+    const isSpaced = positions.every(function (existing) {
+      return Math.abs(x - existing) >= minSpacing;
+    });
 
-          if (isSpaced) {
-            positions.push(x);
-            return x;
-          }
+    if (isSpaced) {
+      positions.push(x);
+      return x;
+    }
 
-        }
+  }
 
-        return null;
+  return null;
 
-      }
+}
 
       // Vertical marks
 
@@ -276,7 +276,7 @@ const noteheadCount = Math.floor(random(1, 2));
 
 for (let i = 0; i < noteheadCount; i++) {
 
-  const x = getSpacedPosition();
+  const x = getSpacedPosition(24);
 
   if (x === null) continue;
 
