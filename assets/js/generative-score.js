@@ -163,7 +163,7 @@
 
         if (x === null) continue;
 
-        const h = random(12, 38);
+        const h = random(8, 24);
 
         const top = BASELINE - h * random(0.4, 1);
         const bottom = BASELINE + h * random(0.2, 1);
@@ -190,8 +190,8 @@
 
         if (x === null) continue;
 
-        const width = random(5, 7);
-        const height = random(8, 11);
+          const width = random(10, 13);
+          const height = random(14, 18);
 
         const notehead = document.createElementNS(
           "http://www.w3.org/2000/svg",
