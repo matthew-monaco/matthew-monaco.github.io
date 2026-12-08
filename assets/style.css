@@ -337,9 +337,10 @@ details[open] > *:not(summary) {
 
   overflow: hidden;
 
-  transition: background 0.2s ease,
-              color 0.2s ease,
-              border-color 0.2s ease;
+transition:
+  background 750ms ease,
+  border-color 750ms ease,
+  padding 750ms ease;
 }
 
 #works-page .works-mode:hover,
@@ -494,7 +495,7 @@ details[open] > *:not(summary) {
   overflow: visible;
   cursor: pointer;
 
-   animation: worksDetailsAppear 0.5s ease;
+   animation: worksDetailsAppear 750ms ease both;
 }
 
 #works-page .work-details[hidden] {
