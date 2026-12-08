@@ -195,8 +195,8 @@
 
         const isLarge = Math.random() < 0.5;
 
-        const width = isLarge ? 16 : 9;
-        const height = isLarge ? 36 : 20;
+        const width = isLarge ? 21 : 13;
+        const height = isLarge ? 13 : 8;
 
         // Random vertical position:
         // on the line, above, or below
