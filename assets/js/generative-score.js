@@ -84,21 +84,6 @@ function createHarmonicNotehead(x, centerY, size) {
 
   notehead.appendChild(artwork);
   
-// DEBUG: mark the calculated centre
-
-const marker = document.createElementNS(
-  "http://www.w3.org/2000/svg",
-  "circle"
-);
-
-marker.setAttribute("cx", 253.5);
-marker.setAttribute("cy", 253.5);
-marker.setAttribute("r", 25);
-marker.setAttribute("fill", "red");
-marker.setAttribute("stroke", "none");
-
-notehead.appendChild(marker);
-  
   return notehead;
   
 }
