@@ -180,7 +180,8 @@
       }
 
 
-      // Harmonic noteheads (filled rhombuses)
+      
+      // Harmonic noteheads: two sizes, random vertical position
 
       const noteheadCount = Math.floor(random(1, 2));
 
@@ -190,8 +191,27 @@
 
         if (x === null) continue;
 
-          const width = random(14, 18);
-          const height = random(10, 13);
+        // 50/50 chance of large or small
+
+        const isLarge = Math.random() < 0.5;
+
+        const width = isLarge ? 16 : 9;
+        const height = isLarge ? 36 : 20;
+
+        // Random vertical position:
+        // on the line, above, or below
+
+        const verticalPosition = Math.floor(random(0, 3));
+
+        let centerY;
+
+        if (verticalPosition === 0) {
+          centerY = BASELINE;
+        } else if (verticalPosition === 1) {
+          centerY = BASELINE - random(12, 28);
+        } else {
+          centerY = BASELINE + random(12, 28);
+        }
 
         const notehead = document.createElementNS(
           "http://www.w3.org/2000/svg",
@@ -200,19 +220,23 @@
 
         notehead.setAttribute(
           "points",
-          `
-            ${x},${BASELINE - height / 2}
-            ${x + width / 2},${BASELINE}
-            ${x},${BASELINE + height / 2}
-            ${x - width / 2},${BASELINE}
-          `
+          [
+            `${x},${centerY - height / 2}`,
+            `${x + width / 2},${centerY}`,
+            `${x},${centerY + height / 2}`,
+            `${x - width / 2},${centerY}`
+          ].join(" ")
         );
 
-        notehead.setAttribute("class", "harmonic-notehead");
+        notehead.setAttribute(
+          "class",
+          "harmonic-notehead"
+        );
 
         svg.appendChild(notehead);
 
       }
+
 
 
     });
