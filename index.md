@@ -89,18 +89,17 @@ positionPopups();
 <p>2027</p>
 
 <p>5 Jan. - Premiere of <strong>Ping-Pong</strong> for large ensemble by the San Francisco Contemporary Music Players (S<small>AN</small> F<small>RANCISCO</small>, USA)</p>
-
 <p>10 Mar. - Performance of <strong>Thread</strong> by Divertimento Ensemble (Italian premiere) (M<small>ILAN</small>, I<small>TALY</small>)</p>
-
 <p>22 May - Premiere of a <strong>New Work</strong> for the Maîtrise de Caen (C<small>AEN</small>, F<small>RANCE</small>)</p>
-
 <p>3 Jun. - Premiere of a <strong>New Work</strong> for Les Pages et Les Chantres du Centre de Musique Baroque de Versailles (V<small>ERSAILLES</small>, F<small>RANCE</small>)</p>
-
 <p>27 Jun. - Performance of <strong>Zagzig</strong> by Ninon Hannecart-Ségal at the Sainte-Chapelle of Paris (French premiere) (P<small>ARIS</small>, F<small>RANCE</small>)</p>
 
 <br>
-<span class="green-bold">Past events (2026)</span>
 
+<details>
+<summary><span style="color: green"><strong>Click here to view past events</strong></span></summary>
+
+<span class="green-bold">2026</span>
 <p>25 Nov. - Premiere of <strong>Schmear</strong> for violoncello by Anna Grenzner as part of <em>Coincidence im Gespräch Vol.2</em> (G<small>RAZ</small>, A<small>USTRIA</small>)</p>
 <p>20 Nov. - Premiere of <strong>That Strange Flower, the Sun</strong> by the United Instruments of Lucilin at the <em>Rainy Days</em> festival (L<small>UXEMBOURG</small> C<small>ITY</small>, L<small>UXEMBOURG</small>)</p>
 <p>20 Sep. - Performance of <strong>I've Heard That Song Before</strong> by Maria Eleonora Caminada (R<small>OZZANO</small>, I<small>TALY</small>)</p>
@@ -112,3 +111,5 @@ positionPopups();
 <p>15 Mar. - Performance of <strong>Scuffle</strong> by the Patsiaoura Ensemble <em>Reaching the Limits</em> festival (N<small>ICOSIA</small>, C<small>YPRUS</small>)</p>
 <p>14 Mar. - Premiere of <strong>Scuffle</strong> by the Patsiaoura Ensemble at the <em>Reaching the Limits</em> festival (L<small>ARNACA</small>, C<small>YPRUS</small>)</p>
 <p>7 Feb. - Duo performance with Myra Melford as part of the <em>CalPerformances</em> series (B<small>ERKELEY</small>, USA)</p>
+</details>
+
