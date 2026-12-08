@@ -9,12 +9,12 @@ permalink: /works
   <div class="works-controls">
     <button class="works-mode active"
             data-mode="chronological">
-      Chronological
+      <span class="small-caps"><strong>Chronological</strong></span>
     </button>
 
     <button class="works-mode"
             data-mode="instrumentation">
-      By instrumentation
+      <span class="small-caps"><strong>By instrumentation</strong></span>
     </button>
   </div>
 
