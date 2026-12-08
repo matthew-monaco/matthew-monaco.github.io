@@ -610,7 +610,7 @@ transition:
   overflow: visible;
 
   opacity: 0;
-  transition: opacity 1.5s ease-in-out;
+  transition: opacity var(--score-fade-duration, 1s) ease-in-out;
 }
 
 /* Fade states */
