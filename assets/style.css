@@ -585,6 +585,7 @@ transition:
 }
 
 
+
 /* =====================================
    GENERATIVE MUSICAL SCORE
    ===================================== */
@@ -608,6 +609,7 @@ transition:
   height: 100%;
   overflow: visible;
 
+  opacity: 0;
   transition: opacity 1.5s ease-in-out;
 }
 
@@ -624,12 +626,22 @@ transition:
 
 /* Line and notation styling */
 
-.score-line svg path {
+.score-line svg > path {
   fill: none;
   stroke: currentColor;
   stroke-width: 1.5;
   stroke-linecap: round;
 }
+
+/* Harmonic noteheads */
+
+.score-line svg .harmonic-notehead path {
+  fill: #000000;
+  fill-opacity: 1;
+  stroke: none;
+}
+
+/* Circles, if any remain */
 
 .score-line svg circle {
   fill: currentColor;
@@ -656,15 +668,3 @@ transition:
 
 }
 
-#header-score svg,
-#footer-score svg {
-  opacity: 1 !important;
-}
-
-#header-score svg g,
-#footer-score svg g,
-#header-score svg g path,
-#footer-score svg g path {
-  opacity: 1 !important;
-  fill: #000000 !important;
-}
