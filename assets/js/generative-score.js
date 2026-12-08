@@ -66,7 +66,9 @@ notehead.setAttribute(
 
     path.setAttribute("d", pathData);
 
-    path.setAttribute("fill", "currentColor");
+    path.setAttribute("fill", "#000000");
+    path.setAttribute("fill-opacity", "1");
+    path.setAttribute("opacity", "1");
     path.setAttribute("stroke", "none");
 
     notehead.appendChild(path);
