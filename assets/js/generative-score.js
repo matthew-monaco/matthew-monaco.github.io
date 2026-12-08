@@ -250,7 +250,7 @@ const h = lineLengths[
 
 // Three possible line thicknesses
 
-const lineThicknesses = [55, 144, 10000];
+const lineThicknesses = [0.8, 2.1, 5.5];
 
 const thickness = lineThicknesses[
   Math.floor(random(0, lineThicknesses.length))
@@ -267,7 +267,7 @@ const bottom = BASELINE + h * random(0.2, 1);
         );
 
         mark.setAttribute("d", `M${x} ${top} V${bottom}`);
-        mark.setAttribute("stroke-width", thickness);
+        mark.style.strokeWidth = thickness;
 
         svg.appendChild(mark);
 
