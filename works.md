@@ -457,7 +457,7 @@ permalink: /works
       <div class="work-details" hidden>
         <p>2019 ▪ 23'</p>
         <p><em>Flute, clarinet, percussion, piano, violin, violoncello, double bass, and baritone solo</em></p>
-        <p>Premiered by <strong>Alinéa, Ty Bouque, Tristan Rais-Sherman</strong> in January 2020 (B<small">OSTON</small>, USA).</p>
+        <p>Premiered by <strong>Alinéa, Ty Bouque, Tristan Rais-Sherman</strong> in January 2020 (B<small>OSTON</small>, USA).</p>
   <iframe
     width="100%"
     height="166"
