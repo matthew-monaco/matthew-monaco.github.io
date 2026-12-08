@@ -179,28 +179,41 @@
 
       }
 
-      // Dots
 
-      const dotCount = Math.floor(random(1, 2));
+      // Harmonic noteheads (filled rhombuses)
 
-      for (let i = 0; i < dotCount; i++) {
+      const noteheadCount = Math.floor(random(1, 2));
+
+      for (let i = 0; i < noteheadCount; i++) {
 
         const x = getSpacedPosition();
 
         if (x === null) continue;
 
-        const dot = document.createElementNS(
+        const width = random(5, 7);
+        const height = random(8, 11);
+
+        const notehead = document.createElementNS(
           "http://www.w3.org/2000/svg",
-          "circle"
+          "polygon"
         );
 
-        dot.setAttribute("cx", x);
-        dot.setAttribute("cy", BASELINE);
-        dot.setAttribute("r", random(1.5, 3));
+        notehead.setAttribute(
+          "points",
+          `
+            ${x},${BASELINE - height / 2}
+            ${x + width / 2},${BASELINE}
+            ${x},${BASELINE + height / 2}
+            ${x - width / 2},${BASELINE}
+          `
+        );
 
-        svg.appendChild(dot);
+        notehead.setAttribute("class", "harmonic-notehead");
+
+        svg.appendChild(notehead);
 
       }
+
 
     });
 
