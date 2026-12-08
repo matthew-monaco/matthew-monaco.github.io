@@ -250,7 +250,7 @@ const h = lineLengths[
 
 // Three possible line thicknesses
 
-const lineThicknesses = [0.8, 2.1, 5.5];
+const lineThicknesses = [1.3, 2.1, 3.4];
 
 const thickness = lineThicknesses[
   Math.floor(random(0, lineThicknesses.length))
