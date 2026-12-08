@@ -32,7 +32,7 @@ permalink: /works
              data-instrumentation="Coming soon">
 
       <button class="work-title" type="button">
-        New work for children's choir
+        New work(s) for children's choir
       </button>
 
       <div class="work-details" hidden>
