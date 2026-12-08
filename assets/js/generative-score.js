@@ -190,8 +190,8 @@
 
         if (x === null) continue;
 
-          const width = random(10, 13);
-          const height = random(14, 18);
+          const width = random(14, 18);
+          const height = random(10, 13);
 
         const notehead = document.createElementNS(
           "http://www.w3.org/2000/svg",
