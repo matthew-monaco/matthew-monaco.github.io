@@ -36,9 +36,10 @@ permalink: /works
       </button>
 
       <div class="work-details" hidden>
-        <p>2027 ▪ 5'</p>
-        <p><em>SATB choir</em></p>
-        <p>Commissioned by <strong>Les Cris de Paris</strong> as part of their program A.V.E.C. (Ateliers voix et composition). More details coming soon.</p>
+        <p>2027 ▪ c. 3' each</p>
+        <p><em>Choir, various formations</em></p>
+        <p>Commissioned by <strong>Les Cris de Paris</strong> as part of their program A.V.E.C. (Ateliers voix et composition). Three short works the <strong>Maîtrise de Caen</strong> and Les Pages et <strong>Les Chantres du Centre de Musique Baroque de Versailles</strong>.</p>
+        <p>More details coming soon.</p>
       </div>
 
     </article>
