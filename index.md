@@ -93,9 +93,7 @@ positionPopups();
 <p>22 May - Premiere of a <strong>New Work</strong> for the Maîtrise de Caen (C<small>AEN</small>, F<small>RANCE</small>)</p>
 <p>3 Jun. - Premiere of a <strong>New Work</strong> for Les Pages et Les Chantres du Centre de Musique Baroque de Versailles (V<small>ERSAILLES</small>, F<small>RANCE</small>)</p>
 <p>27 Jun. - Performance of <strong>Zagzig</strong> by Ninon Hannecart-Ségal at the Sainte-Chapelle of Paris (French premiere) (P<small>ARIS</small>, F<small>RANCE</small>)</p>
-
 <br>
-
 <details>
 <summary><span style="color: green"><strong>Click here to view past events</strong></span></summary>
 
