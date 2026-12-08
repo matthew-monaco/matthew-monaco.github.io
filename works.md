@@ -244,7 +244,7 @@ permalink: /works
       <div class="work-details" hidden>
         <p>2024 ▪ 8'</p>
         <p><em>Contrabass clarinet and electronics</em></p>
-        <p>Premiered by <strong>Alain Billard</strong> at the <strong>ManiFeste</strong> festival at <strong">Ircam</strong> in June, 2024 (P<small>ARIS</small>, F<small>RANCE</small>).</p>
+        <p>Premiered by <strong>Alain Billard</strong> at the <strong>ManiFeste</strong> festival at <strong>Ircam</strong> in June, 2024 (P<small>ARIS</small>, F<small>RANCE</small>).</p>
   <iframe
     width="100%"
     height="166"
