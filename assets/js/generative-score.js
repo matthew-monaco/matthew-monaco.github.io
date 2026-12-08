@@ -29,35 +29,193 @@
   // GENERATE RANDOM SCORE
   // =====================================
 
-  function generateScore() {
 
-    const isMobile = window.innerWidth <= MOBILE_BREAKPOINT;
+function generateScore() {
 
-    const zoneWidth = isMobile ? 100 : 200;
+  const svg = document.createElementNS(
+    "http://www.w3.org/2000/svg",
+    "svg"
+  );
 
-    const zones = [
-      { min: 5, max: zoneWidth - 5 },
-      { min: WIDTH - zoneWidth + 5, max: WIDTH - 5 }
-    ];
+  svg.setAttribute("viewBox", `0 0 ${WIDTH} ${HEIGHT}`);
+  svg.setAttribute("aria-hidden", "true");
 
-    const svg = document.createElementNS(
-      "http://www.w3.org/2000/svg",
-      "svg"
-    );
+  // =====================================
+  // MAIN HORIZONTAL LINE
+  // =====================================
 
-    svg.setAttribute("viewBox", `0 0 ${WIDTH} ${HEIGHT}`);
-    svg.setAttribute("aria-hidden", "true");
+  const line = document.createElementNS(
+    "http://www.w3.org/2000/svg",
+    "path"
+  );
 
-    // Main horizontal line
+  line.setAttribute("d", `M0 ${BASELINE} H${WIDTH}`);
 
-    const line = document.createElementNS(
-      "http://www.w3.org/2000/svg",
-      "path"
-    );
+  svg.appendChild(line);
 
-    line.setAttribute("d", `M0 ${BASELINE} H${WIDTH}`);
+  // =====================================
+  // CLUSTER SETTINGS
+  // =====================================
 
-    svg.appendChild(line);
+  const clusterCount = Math.floor(random(3, 5));
+
+  const MIN_CLUSTER_WIDTH = 100;
+  const MAX_CLUSTER_WIDTH = 150;
+
+  const MIN_CLUSTER_GAP = 100;
+  const EDGE_MARGIN = 50;
+
+  // Generate cluster widths
+
+  const clusters = [];
+
+  for (let i = 0; i < clusterCount; i++) {
+
+    clusters.push({
+      width: random(
+        MIN_CLUSTER_WIDTH,
+        MAX_CLUSTER_WIDTH
+      )
+    });
+
+  }
+
+  // Calculate remaining available space
+
+  const totalClusterWidth = clusters.reduce(
+    (sum, cluster) => sum + cluster.width,
+    0
+  );
+
+  const minimumGaps =
+    EDGE_MARGIN * 2 +
+    MIN_CLUSTER_GAP * (clusterCount - 1);
+
+  const freeSpace =
+    WIDTH - totalClusterWidth - minimumGaps;
+
+  // Randomly distribute additional empty space
+  // across the outer margins and internal gaps
+
+  const gapWeights = [];
+
+  for (let i = 0; i <= clusterCount; i++) {
+    gapWeights.push(random(0.5, 2));
+  }
+
+  const totalWeight = gapWeights.reduce(
+    (sum, weight) => sum + weight,
+    0
+  );
+
+  const extraGaps = gapWeights.map(
+    weight => freeSpace * weight / totalWeight
+  );
+
+  // Calculate actual cluster positions
+
+  let currentX = EDGE_MARGIN + extraGaps[0];
+
+  clusters.forEach(function (cluster, index) {
+
+    cluster.start = currentX;
+    cluster.end = currentX + cluster.width;
+
+    currentX =
+      cluster.end +
+      MIN_CLUSTER_GAP +
+      extraGaps[index + 1];
+
+  });
+
+  // =====================================
+  // GENERATE MARKS INSIDE EACH CLUSTER
+  // =====================================
+
+  clusters.forEach(function (cluster) {
+
+    const positions = [];
+
+    function getSpacedPosition() {
+
+      for (
+        let attempt = 0;
+        attempt < MAX_ATTEMPTS;
+        attempt++
+      ) {
+
+        const x = random(cluster.start, cluster.end);
+
+        const isSpaced = positions.every(function (existing) {
+          return Math.abs(x - existing) >= MIN_SPACING;
+        });
+
+        if (isSpaced) {
+          positions.push(x);
+          return x;
+        }
+
+      }
+
+      return null;
+
+    }
+
+    // Vertical marks
+
+    const markCount = Math.floor(random(2, 4));
+
+    for (let i = 0; i < markCount; i++) {
+
+      const x = getSpacedPosition();
+
+      if (x === null) continue;
+
+      const h = random(12, 38);
+
+      const top = BASELINE - h * random(0.4, 1);
+      const bottom = BASELINE + h * random(0.2, 1);
+
+      const mark = document.createElementNS(
+        "http://www.w3.org/2000/svg",
+        "path"
+      );
+
+      mark.setAttribute("d", `M${x} ${top} V${bottom}`);
+
+      svg.appendChild(mark);
+
+    }
+
+    // Isolated dots
+
+    const dotCount = Math.floor(random(0, 2));
+
+    for (let i = 0; i < dotCount; i++) {
+
+      const x = getSpacedPosition();
+
+      if (x === null) continue;
+
+      const dot = document.createElementNS(
+        "http://www.w3.org/2000/svg",
+        "circle"
+      );
+
+      dot.setAttribute("cx", x);
+      dot.setAttribute("cy", BASELINE);
+      dot.setAttribute("r", random(1.5, 3));
+
+      svg.appendChild(dot);
+
+    }
+
+  });
+
+  return svg;
+
+}
+
 
     // =====================================
     // GENERATE EDGE ZONES
