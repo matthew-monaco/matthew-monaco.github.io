@@ -175,10 +175,26 @@
 
         if (x === null) continue;
 
-        const h = random(8, 24);
+        // Three possible line lengths
 
-        const top = BASELINE - h * random(0.4, 1);
-        const bottom = BASELINE + h * random(0.2, 1);
+const lineLengths = [8, 13, 21];
+
+const h = lineLengths[
+  Math.floor(random(0, lineLengths.length))
+];
+
+// Three possible line thicknesses
+
+const lineThicknesses = [0.8, 1.3, 2.1];
+
+const thickness = lineThicknesses[
+  Math.floor(random(0, lineThicknesses.length))
+];
+
+// Random vertical alignment
+
+const top = BASELINE - h * random(0.4, 1);
+const bottom = BASELINE + h * random(0.2, 1);
 
         const mark = document.createElementNS(
           "http://www.w3.org/2000/svg",
@@ -186,6 +202,7 @@
         );
 
         mark.setAttribute("d", `M${x} ${top} V${bottom}`);
+        mark.setAttribute("stroke-width", thickness);
 
         svg.appendChild(mark);
 
