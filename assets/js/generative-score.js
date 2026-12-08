@@ -126,10 +126,10 @@
     // =====================================
 
     const availablePositions = [
-      BASELINE - 12,
-      BASELINE - 28,
-      BASELINE + 12,
-      BASELINE + 28
+      BASELINE - 8,
+      BASELINE - 16,
+      BASELINE + 8,
+      BASELINE + 16
     ];
 
     // =====================================
