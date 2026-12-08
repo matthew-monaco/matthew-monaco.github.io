@@ -121,6 +121,18 @@
     });
 
     // =====================================
+    // FOUR UNIQUE VERTICAL POSITIONS
+    // Shared across the entire composition
+    // =====================================
+
+    const availablePositions = [
+      BASELINE - 12,
+      BASELINE - 28,
+      BASELINE + 12,
+      BASELINE + 28
+    ];
+
+    // =====================================
     // GENERATE ELEMENTS INSIDE CLUSTERS
     // =====================================
 
@@ -179,9 +191,9 @@
 
       }
 
-
-      
-      // Harmonic noteheads: two sizes, random vertical position
+      // =====================================
+      // HARMONIC NOTEHEADS
+      // =====================================
 
       const noteheadCount = Math.floor(random(1, 2));
 
@@ -198,22 +210,21 @@
         const width = isLarge ? 21 : 13;
         const height = isLarge ? 13 : 8;
 
-        // Four fixed vertical positions, each used only once
+        // Select a unique vertical position
 
-const availablePositions = [
-  BASELINE - 12,  // Slightly above
-  BASELINE - 28,  // Higher
-  BASELINE + 12,  // Slightly below
-  BASELINE + 28   // Lower
-];
+        let centerY = BASELINE;
 
-const verticalIndex = Math.floor(
-  random(0, availablePositions.length)
-);
+        if (availablePositions.length > 0) {
 
-const centerY = availablePositions.splice(
-  verticalIndex, 1
-)[0];
+          const verticalIndex = Math.floor(
+            random(0, availablePositions.length)
+          );
+
+          centerY = availablePositions.splice(
+            verticalIndex, 1
+          )[0];
+
+        }
 
         const notehead = document.createElementNS(
           "http://www.w3.org/2000/svg",
@@ -238,8 +249,6 @@ const centerY = availablePositions.splice(
         svg.appendChild(notehead);
 
       }
-
-
 
     });
 
