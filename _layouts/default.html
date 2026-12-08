@@ -99,6 +99,17 @@ document.addEventListener("DOMContentLoaded", function () {
     catalogue.querySelectorAll(".work-card")
   );
 
+  // ANIMATION SETTINGS
+
+  const animationDuration = 750;
+  const animationEasing = "cubic-bezier(0.22, 0.61, 0.36, 1)";
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  const activeAnimations = new WeakMap();
+
   const categories = {
     chronological: [
       "Coming soon",
@@ -125,7 +136,101 @@ document.addEventListener("DOMContentLoaded", function () {
 
   let currentMode = "chronological";
 
-  // Close all expanded compositions
+  // =====================================
+  // FLIP ANIMATION
+  // =====================================
+
+  function capturePositions() {
+
+    const positions = new Map();
+
+    works.forEach(function (work) {
+
+      // Cancel an unfinished previous animation
+
+      const previousAnimation = activeAnimations.get(work);
+
+      if (previousAnimation) {
+        previousAnimation.cancel();
+      }
+
+      positions.set(
+        work,
+        work.getBoundingClientRect()
+      );
+
+    });
+
+    return positions;
+
+  }
+
+  function animateLayout(previousPositions) {
+
+    if (reducedMotion) return;
+
+    works.forEach(function (work) {
+
+      const previous = previousPositions.get(work);
+
+      const current = work.getBoundingClientRect();
+
+      if (!previous || !current.width || !current.height) return;
+
+      const dx = previous.left - current.left;
+      const dy = previous.top - current.top;
+
+      const scaleX = previous.width / current.width;
+      const scaleY = previous.height / current.height;
+
+      // No animation needed if nothing moved or changed size
+
+      if (
+        Math.abs(dx) < 0.5 &&
+        Math.abs(dy) < 0.5 &&
+        Math.abs(scaleX - 1) < 0.005 &&
+        Math.abs(scaleY - 1) < 0.005
+      ) return;
+
+      work.style.transformOrigin = "top left";
+
+      work.style.willChange = "transform";
+
+      const animation = work.animate(
+        [
+          {
+            transform:
+              `translate(${dx}px, ${dy}px) scale(${scaleX}, ${scaleY})`
+          },
+          {
+            transform: "translate(0px, 0px) scale(1, 1)"
+          }
+        ],
+        {
+          duration: animationDuration,
+          easing: animationEasing
+        }
+      );
+
+      activeAnimations.set(work, animation);
+
+      animation.onfinish = function () {
+
+        work.style.willChange = "";
+
+        if (activeAnimations.get(work) === animation) {
+          activeAnimations.delete(work);
+        }
+
+      };
+
+    });
+
+  }
+
+  // =====================================
+  // CLOSE ALL COMPOSITIONS
+  // =====================================
 
   function closeAll() {
 
@@ -144,7 +249,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-  // Set up composition click behaviour
+  // =====================================
+  // COMPOSITION CLICK BEHAVIOUR
+  // =====================================
 
   works.forEach(function (work) {
 
@@ -163,6 +270,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
       if (event.target.closest("a")) return;
 
+      // Remember the original positions
+
+      const previousPositions = capturePositions();
+
       const wasOpen = work.classList.contains("is-expanded");
 
       // Close all compositions
@@ -171,7 +282,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
       // Clicking an already-open composition closes it
 
-      if (wasOpen) return;
+      if (wasOpen) {
+
+        animateLayout(previousPositions);
+
+        return;
+
+      }
 
       // Expand selected composition
 
@@ -181,11 +298,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
       button.setAttribute("aria-expanded", "true");
 
+      // Animate the entire grid rearrangement
+
+      animateLayout(previousPositions);
+
     });
 
   });
 
-  // Organize compositions into categories
+  // =====================================
+  // ORGANIZE COMPOSITIONS INTO CATEGORIES
+  // =====================================
 
   function renderWorks(mode) {
 
@@ -211,8 +334,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       if (matchingWorks.length === 0) return;
 
-      // Create category section
-
       const section = document.createElement("section");
 
       section.className = "works-section";
@@ -225,8 +346,6 @@ document.addEventListener("DOMContentLoaded", function () {
       const grid = document.createElement("div");
 
       grid.className = "works-grid";
-
-      // Add compositions
 
       matchingWorks.forEach(function (work) {
 
@@ -243,7 +362,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-  // Switch between viewing modes
+  // =====================================
+  // SWITCH BETWEEN VIEWING MODES
+  // =====================================
 
   controls.forEach(function (button) {
 
@@ -270,7 +391,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   });
 
-  // Initial display
+  // =====================================
+  // INITIAL DISPLAY
+  // =====================================
 
   renderWorks(currentMode);
 
