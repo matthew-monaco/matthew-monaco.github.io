@@ -89,19 +89,43 @@ body {
   font-weight: bold;
 }
 
+
 .nav-link {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
   text-decoration: none;
   color: black;
   padding: 4px 6px;
   border-radius: 5px;
   display: inline-block;
-  transition: transform 0.15s ease, color 0.15s ease, background 0.15s ease;
+
+  transition: color 0.3s ease;
+}
+
+.nav-link::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background: rgba(0, 128, 0, 0.12);
+
+  transform: scale(0);
+  transform-origin: top left;
+
+  transition: transform 500ms ease;
+}
+
+.nav-link:hover::before {
+  transform: scale(1);
 }
 
 .nav-link:hover {
   color: forestgreen;
-  background: rgba(0, 128, 0, 0.08);
 }
+
 
 .nav-link:hover span {   
   transform: scale(1.05);
@@ -233,7 +257,7 @@ a {
   transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
 
-a:hover {
+a:not(.nav-link):hover {
   color: forestgreen;
   background-color: rgba(0, 128, 0, 0.08);
   transform: scale(1.05);
