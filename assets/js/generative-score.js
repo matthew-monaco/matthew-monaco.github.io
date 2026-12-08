@@ -48,7 +48,7 @@ const scale = size / 507;
 
 notehead.setAttribute(
   "transform",
-  `translate(${x}, ${centerY}) scale(${scale}) translate(-350, -128)`
+  `translate(${x}, ${centerY}) scale(${scale}) translate(-253.1, -253.45)`
 );
 
   const shapes = [
@@ -82,8 +82,8 @@ const marker = document.createElementNS(
   "circle"
 );
 
-marker.setAttribute("cx", 253.5);
-marker.setAttribute("cy", 253.5);
+marker.setAttribute("cx", 253.1);
+marker.setAttribute("cy", 253.45);
 marker.setAttribute("r", 25);
 marker.setAttribute("fill", "red");
 marker.setAttribute("stroke", "none");
