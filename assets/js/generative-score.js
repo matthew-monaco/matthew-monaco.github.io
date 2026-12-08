@@ -44,7 +44,7 @@ function createHarmonicNotehead(x, centerY, size) {
   // Original SVG coordinate system:
   // 507 x 507, with artwork centred around 253.5
 
-  const scale = size / 507;
+const scale = size / 507;
 
 notehead.setAttribute(
   "transform",
@@ -75,6 +75,20 @@ notehead.setAttribute(
 
   });
 
+// DEBUG: show the calculated centre
+
+const marker = document.createElementNS(
+  "http://www.w3.org/2000/svg",
+  "circle"
+);
+
+marker.setAttribute("cx", 253);
+marker.setAttribute("cy", 253);
+marker.setAttribute("r", 5);
+marker.setAttribute("fill", "red");
+
+notehead.appendChild(marker);
+  
   return notehead;
 
 }
