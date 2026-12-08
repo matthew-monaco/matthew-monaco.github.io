@@ -5,7 +5,7 @@
   // SETTINGS
   // =====================================
 
-  const HOLD_TIME = 5000;
+  const HOLD_TIME = 3000;
   const FADE_TIME = 1000;
 
   const WIDTH = 1000;
@@ -71,12 +71,12 @@
 
     zones.forEach(function (zone) {
 
-      const clusterCount = Math.floor(random(2, 5));
+      const clusterCount = Math.floor(random(1, 3));
 
       for (let c = 0; c < clusterCount; c++) {
 
         const center = random(zone.min, zone.max);
-        const markCount = Math.floor(random(3, 8));
+        const markCount = Math.floor(random(2, 4));
 
         for (let i = 0; i < markCount; i++) {
 
@@ -107,7 +107,7 @@
 
       // Isolated dots
 
-      const dotCount = Math.floor(random(1, 4));
+      const dotCount = Math.floor(random(0, 2));
 
       for (let i = 0; i < dotCount; i++) {
 
