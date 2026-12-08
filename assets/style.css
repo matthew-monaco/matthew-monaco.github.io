@@ -655,3 +655,8 @@ transition:
   }
 
 }
+
+.score-line svg polygon.harmonic-notehead {
+  fill: currentColor;
+  stroke: none;
+}
