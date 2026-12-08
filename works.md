@@ -38,7 +38,7 @@ permalink: /works
       <div class="work-details" hidden>
         <p>2027 ▪ 5'</p>
         <p><em>SATB choir</em></p>
-        <p>Commissioned by <strong>Les Cris de Paris</strong> as part of their program AVEC (Ateliers voix et composition). More details coming soon.</p>
+        <p>Commissioned by <strong>Les Cris de Paris</strong> as part of their program A.V.E.C. (Ateliers voix et composition). More details coming soon.</p>
       </div>
 
     </article>
