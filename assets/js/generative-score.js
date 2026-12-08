@@ -6,8 +6,13 @@
   // =====================================
 
   const HOLD_TIME = 1500;
-  const FADE_TIME = 1500;
+  const FADE_TIME = 1000;
 
+document.documentElement.style.setProperty(
+  "--score-fade-duration",
+  `${FADE_TIME}ms`
+);
+  
   const WIDTH = 1000;
   const HEIGHT = 100;
   const BASELINE = 50;
@@ -245,7 +250,7 @@ const h = lineLengths[
 
 // Three possible line thicknesses
 
-const lineThicknesses = [2.1, 5.5, 14.4];
+const lineThicknesses = [13, 21, 34];
 
 const thickness = lineThicknesses[
   Math.floor(random(0, lineThicknesses.length))
