@@ -55,7 +55,7 @@ permalink: /works
 
       <div class="work-details" hidden>
           <p>2028 ▪ 10'</p>
-          <p><em>Baritone and piano</em></p>
+          <p><span class="small-caps">Baritone and piano</span></p>
           <p>Song cycle. Details coming soon.</p>
       </div>
 
@@ -71,7 +71,7 @@ permalink: /works
 
       <div class="work-details" hidden>
        <p>2026 ▪ 6'</p>
-       <p><em>Violoncello</em></p>
+       <p><span class="small-caps">Violoncello</span></p>
        <p>Premiered by <strong>Anna Grenzner</strong> in November 2026 as part of <strong>Coincidence im Gespräch Vol.2</strong> (G<small>RAZ</small>, A<small>USTRIA</small>).</p>
        <p>Recording coming soon.</p>
       </div>
@@ -88,7 +88,7 @@ permalink: /works
 
       <div class="work-details" hidden>
         <p>2026 ▪ 7'</p>
-        <p><em>Mezzo-soprano, flute, violoncello, and piano</em></p>
+        <p><span class="small-caps">Mezzo-soprano, flute, violoncello, and piano</span></p>
         <p>Wallace Stevens settings, from <em>Harmonium</em> (1923): Tea, From the Misery of Don Joost, Valley Candle, Gubbinal, and Tattoo.</p>
         <p>Premiered by the <strong>United Instruments of Lucilin</strong> and <strong>Clara Barbier Serrano</strong> in November 2026 at the <strong>Rainy Days</strong> festival (L<small>UXEMBOURG</small> C<small>ITY</small>, L<small>UXEMBOURG</small>).</p>
       </div>
