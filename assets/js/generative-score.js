@@ -34,6 +34,7 @@
 // =====================================
 
 
+
 function createHarmonicNotehead(x, centerY, size) {
 
   const notehead = document.createElementNS(
@@ -41,15 +42,24 @@ function createHarmonicNotehead(x, centerY, size) {
     "g"
   );
 
-  // Original SVG coordinate system:
-  // 507 x 507, with artwork centred around 253.5
+  const scale = size / 507;
 
-const scale = size / 507;
+  // Centre the original 507 x 507 SVG viewport
+  notehead.setAttribute(
+    "transform",
+    `translate(${x}, ${centerY}) scale(${scale})`
+  );
 
-notehead.setAttribute(
-  "transform",
-  `translate(${x}, ${centerY}) scale(${scale}) translate(-253.1, -253.45)`
-);
+  // Preserve the original SVG group transformation
+  const artwork = document.createElementNS(
+    "http://www.w3.org/2000/svg",
+    "g"
+  );
+
+  artwork.setAttribute(
+    "transform",
+    "translate(-350, -128)"
+  );
 
   const shapes = [
     "M351.196 381.33 602.952 129.574 630.105 156.727 378.349 408.483Z",
@@ -65,33 +75,17 @@ notehead.setAttribute(
     );
 
     path.setAttribute("d", pathData);
-
     path.setAttribute("fill", "#000000");
-    path.setAttribute("fill-opacity", "1");
-    path.setAttribute("opacity", "1");
     path.setAttribute("stroke", "none");
 
-    notehead.appendChild(path);
+    artwork.appendChild(path);
 
   });
 
-// DEBUG: visible centre marker
+  notehead.appendChild(artwork);
 
-const marker = document.createElementNS(
-  "http://www.w3.org/2000/svg",
-  "circle"
-);
-
-marker.setAttribute("cx", 253.1);
-marker.setAttribute("cy", 253.45);
-marker.setAttribute("r", 25);
-marker.setAttribute("fill", "red");
-marker.setAttribute("stroke", "none");
-
-notehead.appendChild(marker);
-  
   return notehead;
-
+  
 }
 
     
