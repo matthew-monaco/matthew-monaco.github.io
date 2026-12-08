@@ -189,7 +189,7 @@ function generateScore() {
 
     // Isolated dots
 
-    const dotCount = Math.floor(random(0, 2));
+    const dotCount = Math.floor(random(1, 2));
 
     for (let i = 0; i < dotCount; i++) {
 
