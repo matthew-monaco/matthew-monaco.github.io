@@ -655,3 +655,16 @@ transition:
   }
 
 }
+
+#header-score svg,
+#footer-score svg {
+  opacity: 1 !important;
+}
+
+#header-score svg g,
+#footer-score svg g,
+#header-score svg g path,
+#footer-score svg g path {
+  opacity: 1 !important;
+  fill: #000000 !important;
+}
