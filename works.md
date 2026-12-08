@@ -106,8 +106,9 @@ permalink: /works
       <div class="work-details" hidden>
         <p>2026 ▪ 11'</p>
         <p><em>Flute, oboe, clarinet, bassoon, French horn, trumpet, trombone, 2 percussionists, harp, 2 violins, viola, violoncello, and double bass</em></p>
-        <p>To be premiered by the <strong>San Francisco Contemporary Music Players</strong> in January 2027 in San Francisco.</p>
-        <p>Commissioned by the <strong>ARTZenter Institute</strong> as part of their Emerging Composer Completion Grants.</p>      </div>
+        <p>To be premiered by the <strong>San Francisco Contemporary Music Players</strong> in January 2027 (S<small>AN</small> F<small>RANCISCO</small>, USA).</p>
+        <p>Commissioned by the <strong>ARTZenter Institute</strong> as part of their Emerging Composer Completion Grants.</p>      
+        </div>
 
     </article>
     
