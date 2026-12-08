@@ -88,26 +88,26 @@ positionPopups();
 
 <p>2027</p>
 
-<p>5 Jan. - Premiere of <strong>Ping-Pong</strong> for large ensemble by the San Francisco Contemporary Music Players (S<small>AN</small> F<small>RANCISCO</small>, USA)</p>
-<p>10 Mar. - Performance of <strong>Thread</strong> by Divertimento Ensemble (Italian premiere) (M<small>ILAN</small>, I<small>TALY</small>)</p>
-<p>22 May - Premiere of a <strong>New Work</strong> for the Maîtrise de Caen (C<small>AEN</small>, F<small>RANCE</small>)</p>
-<p>3 Jun. - Premiere of a <strong>New Work</strong> for Les Pages et Les Chantres du Centre de Musique Baroque de Versailles (V<small>ERSAILLES</small>, F<small>RANCE</small>)</p>
-<p>27 Jun. - Performance of <strong>Zagzig</strong> by Ninon Hannecart-Ségal at the Sainte-Chapelle of Paris (French premiere) (P<small>ARIS</small>, F<small>RANCE</small>)</p>
+<p>5 Jan. - Premiere of <strong>Ping-Pong</strong> for large ensemble by the San Francisco Contemporary Music Players (<span class="small-caps">San Francisco, USA</span>)</p>
+<p>10 Mar. - Performance of <strong>Thread</strong> by Divertimento Ensemble (Italian premiere) (<span class="small-caps">Milan, Italy</span>)</p>
+<p>22 May - Premiere of a <strong>New Work</strong> for the Maîtrise de Caen (<span class="small-caps">Caen, France</span>)</p>
+<p>3 Jun. - Premiere of a <strong>New Work</strong> for Les Pages et Les Chantres du Centre de Musique Baroque de Versailles (<span class="small-caps">Versailles, France</span>)</p>
+<p>27 Jun. - Performance of <strong>Zagzig</strong> by Ninon Hannecart-Ségal at the Sainte-Chapelle of Paris (French premiere) (<span class="small-caps">Paris, France</span>)</p>
 <br>
 <details>
 <summary><span style="color: green"><strong>Click here to view past events</strong></span></summary>
 
 <span class="green-bold">2026</span>
-<p>25 Nov. - Premiere of <strong>Schmear</strong> for violoncello by Anna Grenzner as part of <em>Coincidence im Gespräch Vol.2</em> (G<small>RAZ</small>, A<small>USTRIA</small>)</p>
-<p>20 Nov. - Premiere of <strong>That Strange Flower, the Sun</strong> by the United Instruments of Lucilin at the <em>Rainy Days</em> festival (L<small>UXEMBOURG</small> C<small>ITY</small>, L<small>UXEMBOURG</small>)</p>
-<p>20 Sep. - Performance of <strong>I've Heard That Song Before</strong> by Maria Eleonora Caminada (R<small>OZZANO</small>, I<small>TALY</small>)</p>
-<p>20 Sep. -  Premiere of <strong>Zagzig</strong> by Ninon Hannecart-Ségal at the <em>Elisabeth Chojnacka Festival</em> (R<small>YBNA</small>, P<small>OLAND</small>)</p>
-<p>13 Sep. - Performance of <strong>I've Heard That Song Before</strong> by Maria Eleonora Caminada (F<small>UBINE</small> M<small>ONFERRATO</small>, I<small>TALY</small>)</p>
-<p>8 Sep. - Performance of <strong>I've Heard That Song Before</strong> by Maria Eleonora Caminada at the <em>Festival Milano in Ascolto</em> (M<small>ILAN</small>, I<small>TALY</small>)</p>
-<p>25 Jun. - Premiere of <strong>Rock Paper Scissors</strong> at <em>Bled Contemporary Music Week</em> (B<small>LED</small>, S<small>LOVENIA</small>)</p> 
-<p>20 May - Premiere of <strong>I've Heard That Song Before</strong> by Maria Eleonora Caminada (M<small>ILAN</small>, I<small>TALY</small>)</p>
-<p>15 Mar. - Performance of <strong>Scuffle</strong> by the Patsiaoura Ensemble <em>Reaching the Limits</em> festival (N<small>ICOSIA</small>, C<small>YPRUS</small>)</p>
-<p>14 Mar. - Premiere of <strong>Scuffle</strong> by the Patsiaoura Ensemble at the <em>Reaching the Limits</em> festival (L<small>ARNACA</small>, C<small>YPRUS</small>)</p>
-<p>7 Feb. - Duo performance with Myra Melford as part of the <em>CalPerformances</em> series (B<small>ERKELEY</small>, USA)</p>
+<p>25 Nov. - Premiere of <strong>Schmear</strong> for violoncello by Anna Grenzner as part of <em>Coincidence im Gespräch Vol.2</em> (<span class="small-caps">Graz, Austria</span>)</p>
+<p>20 Nov. - Premiere of <strong>That Strange Flower, the Sun</strong> by the United Instruments of Lucilin at the <em>Rainy Days</em> festival (<span class="small-caps">Luxembourg City, Luxembourg</span>)</p>
+<p>20 Sep. - Performance of <strong>I've Heard That Song Before</strong> by Maria Eleonora Caminada (<span class="small-caps">Rozzano, Italy</span>)</p>
+<p>20 Sep. -  Premiere of <strong>Zagzig</strong> by Ninon Hannecart-Ségal at the <em>Elisabeth Chojnacka Festival</em> (<span class="small-caps">Rybna, Poland</span>)</p>
+<p>13 Sep. - Performance of <strong>I've Heard That Song Before</strong> by Maria Eleonora Caminada (<span class="small-caps">Fubine Monferrato, Italy</span>)</p>
+<p>8 Sep. - Performance of <strong>I've Heard That Song Before</strong> by Maria Eleonora Caminada at the <em>Festival Milano in Ascolto</em> (<span class="small-caps">Milan, Italy</span>)</p>
+<p>25 Jun. - Premiere of <strong>Rock Paper Scissors</strong> at <em>Bled Contemporary Music Week</em> (<span class="small-caps">Bled, Slovenia</span>)</p> 
+<p>20 May - Premiere of <strong>I've Heard That Song Before</strong> by Maria Eleonora Caminada (<span class="small-caps">Milan, Italy</span>)</p>
+<p>15 Mar. - Performance of <strong>Scuffle</strong> by the Patsiaoura Ensemble <em>Reaching the Limits</em> festival (<span class="small-caps">Nicosia, Cyprus</span>)</p>
+<p>14 Mar. - Premiere of <strong>Scuffle</strong> by the Patsiaoura Ensemble at the <em>Reaching the Limits</em> festival (<span class="small-caps">Larnaca, Cyprus</span>)</p>
+<p>7 Feb. - Duo performance with Myra Melford as part of the <em>CalPerformances</em> series (<span class="small-caps">Berkeley, USA</span>)</p>
 </details>
 
