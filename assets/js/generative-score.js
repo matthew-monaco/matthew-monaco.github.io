@@ -5,7 +5,7 @@
   // SETTINGS
   // =====================================
 
-  const HOLD_TIME = 2000;
+  const HOLD_TIME = 1500;
   const FADE_TIME = 1500;
 
   const WIDTH = 1000;
