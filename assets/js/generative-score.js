@@ -198,20 +198,22 @@
         const width = isLarge ? 21 : 13;
         const height = isLarge ? 13 : 8;
 
-        // Random vertical position:
-        // on the line, above, or below
+        // Four fixed vertical positions, each used only once
 
-        const verticalPosition = Math.floor(random(0, 3));
+const availablePositions = [
+  BASELINE - 12,  // Slightly above
+  BASELINE - 28,  // Higher
+  BASELINE + 12,  // Slightly below
+  BASELINE + 28   // Lower
+];
 
-        let centerY;
+const verticalIndex = Math.floor(
+  random(0, availablePositions.length)
+);
 
-        if (verticalPosition === 0) {
-          centerY = BASELINE;
-        } else if (verticalPosition === 1) {
-          centerY = BASELINE - random(12, 28);
-        } else {
-          centerY = BASELINE + random(12, 28);
-        }
+const centerY = availablePositions.splice(
+  verticalIndex, 1
+)[0];
 
         const notehead = document.createElementNS(
           "http://www.w3.org/2000/svg",
