@@ -33,6 +33,7 @@
 // CUSTOM HARMONIC NOTEHEAD
 // =====================================
 
+
 function createHarmonicNotehead(x, centerY, size) {
 
   const notehead = document.createElementNS(
@@ -40,15 +41,15 @@ function createHarmonicNotehead(x, centerY, size) {
     "g"
   );
 
-  // Original SVG dimensions: 507 x 507
-  // Scale to desired display size
+  // Original SVG coordinate system:
+  // 507 x 507, with artwork centred around 253.5
 
   const scale = size / 507;
 
-  notehead.setAttribute(
-    "transform",
-    `translate(${x}, ${centerY}) scale(${scale}) translate(-602, -381)`
-  );
+notehead.setAttribute(
+  "transform",
+  `translate(${x}, ${centerY}) scale(${scale}) translate(-350, -128)`
+);
 
   const shapes = [
     "M351.196 381.33 602.952 129.574 630.105 156.727 378.349 408.483Z",
@@ -64,6 +65,7 @@ function createHarmonicNotehead(x, centerY, size) {
     );
 
     path.setAttribute("d", pathData);
+
     path.setAttribute("fill", "currentColor");
     path.setAttribute("stroke", "none");
 
@@ -74,6 +76,7 @@ function createHarmonicNotehead(x, centerY, size) {
   return notehead;
 
 }
+
     
     const svg = document.createElementNS(
       "http://www.w3.org/2000/svg",
