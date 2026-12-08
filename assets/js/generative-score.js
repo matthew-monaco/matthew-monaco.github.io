@@ -29,6 +29,52 @@
 
   function generateScore() {
 
+// =====================================
+// CUSTOM HARMONIC NOTEHEAD
+// =====================================
+
+function createHarmonicNotehead(x, centerY, size) {
+
+  const notehead = document.createElementNS(
+    "http://www.w3.org/2000/svg",
+    "g"
+  );
+
+  // Original SVG dimensions: 507 x 507
+  // Scale to desired display size
+
+  const scale = size / 507;
+
+  notehead.setAttribute(
+    "transform",
+    `translate(${x}, ${centerY}) scale(${scale}) translate(-602, -381)`
+  );
+
+  const shapes = [
+    "M351.196 381.33 602.952 129.574 630.105 156.727 378.349 408.483Z",
+    "M576.178 606.191 827.834 354.534 854.987 381.687 603.331 633.344Z",
+    "M602.8 129.64 854.352 381.192 800.047 435.498 548.494 183.945Z"
+  ];
+
+  shapes.forEach(function (pathData) {
+
+    const path = document.createElementNS(
+      "http://www.w3.org/2000/svg",
+      "path"
+    );
+
+    path.setAttribute("d", pathData);
+    path.setAttribute("fill", "currentColor");
+    path.setAttribute("stroke", "none");
+
+    notehead.appendChild(path);
+
+  });
+
+  return notehead;
+
+}
+    
     const svg = document.createElementNS(
       "http://www.w3.org/2000/svg",
       "svg"
@@ -208,64 +254,49 @@ const bottom = BASELINE + h * random(0.2, 1);
 
       }
 
-      // =====================================
-      // HARMONIC NOTEHEADS
-      // =====================================
+// =====================================
+// HARMONIC NOTEHEADS
+// =====================================
 
-      const noteheadCount = Math.floor(random(1, 2));
+const noteheadCount = Math.floor(random(1, 2));
 
-      for (let i = 0; i < noteheadCount; i++) {
+for (let i = 0; i < noteheadCount; i++) {
 
-        const x = getSpacedPosition();
+  const x = getSpacedPosition();
 
-        if (x === null) continue;
+  if (x === null) continue;
 
-        // 50/50 chance of large or small
+  // 50/50 chance of large or small
 
-        const isLarge = Math.random() < 0.5;
+  const isLarge = Math.random() < 0.5;
 
-        const width = isLarge ? 21 : 13;
-        const height = isLarge ? 13 : 8;
+  const size = isLarge ? 22 : 14;
 
-        // Select a unique vertical position
+  // Select a unique vertical position
 
-        let centerY = BASELINE;
+  let centerY = BASELINE;
 
-        if (availablePositions.length > 0) {
+  if (availablePositions.length > 0) {
 
-          const verticalIndex = Math.floor(
-            random(0, availablePositions.length)
-          );
+    const verticalIndex = Math.floor(
+      random(0, availablePositions.length)
+    );
 
-          centerY = availablePositions.splice(
-            verticalIndex, 1
-          )[0];
+    centerY = availablePositions.splice(
+      verticalIndex, 1
+    )[0];
 
-        }
+  }
 
-        const notehead = document.createElementNS(
-          "http://www.w3.org/2000/svg",
-          "polygon"
-        );
+  const notehead = createHarmonicNotehead(
+    x,
+    centerY,
+    size
+  );
 
-        notehead.setAttribute(
-          "points",
-          [
-            `${x},${centerY - height / 2}`,
-            `${x + width / 2},${centerY}`,
-            `${x},${centerY + height / 2}`,
-            `${x - width / 2},${centerY}`
-          ].join(" ")
-        );
+  svg.appendChild(notehead);
 
-        notehead.setAttribute(
-          "class",
-          "harmonic-notehead"
-        );
-
-        svg.appendChild(notehead);
-
-      }
+}
 
     });
 
